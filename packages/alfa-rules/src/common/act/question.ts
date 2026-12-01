@@ -302,5 +302,11 @@ export namespace Question {
       message:
         "Is the same information also available as regular text in the same page?",
     },
+    // R123 (experimental)
+    "does-video-meet-pause-stop-hide-requirements": {
+      type: "boolean",
+      message:
+        "Does this video meet the pause, stop, or hide requirement? Automatic, non-essential motion lasting more than five seconds alongside other content needs a usable pause, stop, or hide mechanism. Answer yes if one works or none is required; answer no only if a required mechanism is missing. Check custom controls with the keyboard, and check that pausing persists while using the rest of the page.",
+    },
   } as const;
 }

@@ -11,6 +11,7 @@ import R117 from "./sia-r117/rule.ts";
 import R118 from "./sia-r118/rule.ts";
 import R121 from "./sia-r121/rule.ts";
 import R122 from "./sia-r122/rule.ts";
+import R123 from "./sia-r123/rule.ts";
 
 export {
   ER8,
@@ -25,4 +26,5 @@ export {
   R118,
   R121,
   R122,
+  R123,
 };
