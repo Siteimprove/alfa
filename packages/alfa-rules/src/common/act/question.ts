@@ -303,10 +303,15 @@ export namespace Question {
         "Is the same information also available as regular text in the same page?",
     },
     // R123 (experimental)
-    "does-video-meet-pause-stop-hide-requirements": {
+    "does-video-require-pause-stop-hide": {
       type: "boolean",
       message:
-        "Does this video meet the pause, stop, or hide requirement? Automatic, non-essential motion lasting more than five seconds alongside other content needs a usable pause, stop, or hide mechanism. Answer yes if one works or none is required; answer no only if a required mechanism is missing. Check custom controls with the keyboard, and check that pausing persists while using the rest of the page.",
+        "Does this video require a pause, stop, or hide control? Answer yes if its motion starts automatically, lasts more than five seconds, is presented alongside other content, and is not essential. Otherwise, answer no.",
+    },
+    "video-pause-control": {
+      type: "node",
+      message:
+        "Where is the control that pauses, stops, or hides this video? Test it, including with the keyboard, and check that pausing persists while using the rest of the page. Answer that there is none if no usable control exists.",
     },
   } as const;
 }

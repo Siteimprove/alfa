@@ -1,6 +1,8 @@
 import { Outcome } from "@siteimprove/alfa-act";
-import { h, Namespace } from "@siteimprove/alfa-dom";
+import { h, Namespace, type Element } from "@siteimprove/alfa-dom";
+import { None, Option } from "@siteimprove/alfa-option";
 import { test } from "@siteimprove/alfa-test";
+import type { Page } from "@siteimprove/alfa-web";
 
 import R123, { Outcomes } from "../../src/sia-r123/rule.ts";
 
@@ -84,18 +86,17 @@ test("evaluate() leaves <marquee> and <blink> to SIA-R70", async (t) => {
 test("evaluate() passes a custom pause control after manual confirmation", async (t) => {
   const target = <video id="clip" autoplay loop muted src="foo.mp4" />;
 
-  const document = h.document([
-    target,
-    <button onclick="document.getElementById('clip').pause()">
-      Pause video
-    </button>,
-  ]);
+  const control = <button>Pause video</button>;
+  const document = h.document([target, control]);
 
   t.deepEqual(
     await evaluate(
       R123,
       { document },
-      oracle({ "does-video-meet-pause-stop-hide-requirements": true }),
+      oracle({
+        "does-video-require-pause-stop-hide": true,
+        "video-pause-control": Option.of(control),
+      }),
     ),
     [
       passed(
@@ -120,7 +121,10 @@ test("evaluate() fails only after review confirms a required pause mechanism is 
     await evaluate(
       R123,
       { document },
-      oracle({ "does-video-meet-pause-stop-hide-requirements": false }),
+      oracle({
+        "does-video-require-pause-stop-hide": true,
+        "video-pause-control": None,
+      }),
     ),
     [
       failed(
@@ -151,13 +155,13 @@ test("evaluate() passes a non-looping video after confirmation", async (t) => {
     await evaluate(
       R123,
       { document },
-      oracle({ "does-video-meet-pause-stop-hide-requirements": true }),
+      oracle({ "does-video-require-pause-stop-hide": false }),
     ),
     [
       passed(
         R123,
         target,
-        { 1: Outcomes.MeetsPauseStopHideRequirement },
+        { 1: Outcomes.DoesNotRequirePauseMechanism },
         Outcome.Mode.SemiAuto,
       ),
     ],
@@ -172,7 +176,10 @@ test("evaluate() fails a non-looping video after confirmation", async (t) => {
     await evaluate(
       R123,
       { document },
-      oracle({ "does-video-meet-pause-stop-hide-requirements": false }),
+      oracle({
+        "does-video-require-pause-stop-hide": true,
+        "video-pause-control": None,
+      }),
     ),
     [
       failed(
@@ -199,4 +206,65 @@ test("evaluate() is inapplicable to video elements outside the HTML namespace", 
   const document = h.document([target]);
 
   t.deepEqual(await evaluate(R123, { document }), [inapplicable(R123)]);
+});
+
+test("evaluate() asks for the control only after confirming one is required", async (t) => {
+  const target = <video autoplay loop src="long.mp4" />;
+  const document = h.document([target]);
+  const questions: string[] = [];
+  const answer = oracle<Page, Element, Element>({
+    "does-video-require-pause-stop-hide": true,
+  });
+
+  t.deepEqual(
+    await evaluate(R123, { document }, (rule, question) => {
+      questions.push(question.uri);
+      return answer(rule, question);
+    }),
+    [cantTell(R123, target, undefined, Outcome.Mode.SemiAuto)],
+  );
+  t.deepEqual(questions, [
+    "does-video-require-pause-stop-hide",
+    "video-pause-control",
+  ]);
+});
+
+test("evaluate() never asks for a control when one is not required", async (t) => {
+  const target = <video autoplay src="short.mp4" />;
+  const document = h.document([target]);
+  const questions: string[] = [];
+  const answer = oracle<Page, Element, Element>({
+    "does-video-require-pause-stop-hide": false,
+  });
+
+  t.deepEqual(
+    await evaluate(R123, { document }, (rule, question) => {
+      questions.push(question.uri);
+      return answer(rule, question);
+    }),
+    [
+      passed(
+        R123,
+        target,
+        { 1: Outcomes.DoesNotRequirePauseMechanism },
+        Outcome.Mode.SemiAuto,
+      ),
+    ],
+  );
+  t.deepEqual(questions, ["does-video-require-pause-stop-hide"]);
+});
+
+test("evaluate() does not use a selected control without the first answer", async (t) => {
+  const target = <video autoplay loop src="long.mp4" />;
+  const control = <button>Pause video</button>;
+  const document = h.document([target, control]);
+
+  t.deepEqual(
+    await evaluate(
+      R123,
+      { document },
+      oracle({ "video-pause-control": Option.of(control) }),
+    ),
+    [cantTell(R123, target)],
+  );
 });

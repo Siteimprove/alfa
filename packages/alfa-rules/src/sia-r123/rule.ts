@@ -2,8 +2,8 @@ import { Diagnostic, Rule } from "@siteimprove/alfa-act";
 import { Element, Namespace, Node, Query } from "@siteimprove/alfa-dom";
 import { Predicate } from "@siteimprove/alfa-predicate";
 import { Err, Ok } from "@siteimprove/alfa-result";
-import { Criterion } from "@siteimprove/alfa-wcag";
 import { EAA } from "@siteimprove/alfa-eaa";
+import { Criterion } from "@siteimprove/alfa-wcag";
 import type { Page } from "@siteimprove/alfa-web";
 
 import { expectation } from "../common/act/expectation.ts";
@@ -31,8 +31,8 @@ const hasControls = hasAttribute("controls");
  * lasting more than five seconds alongside other content.
  *
  * Native controls provide the recognised pause mechanism. Without them, ask
- * whether the requirement is met: markup alone cannot establish actual motion,
- * duration, essentialness, parallel content, or working custom controls.
+ * whether a mechanism is required, then ask the reviewer to select and test it.
+ * The selected node can be retained as a reference by consumers such as Dory.
  * An unanswered question does not establish a failure.
  */
 export default Rule.Atomic.of<Page, Element, Question.Metadata>({
@@ -51,15 +51,18 @@ export default Rule.Atomic.of<Page, Element, Question.Metadata>({
         return {
           1: hasControls(target)
             ? Outcomes.HasPauseMechanism
-            : Question.of(
-                "does-video-meet-pause-stop-hide-requirements",
-                target,
-              ).map((meetsRequirement) =>
-                expectation(
-                  meetsRequirement,
-                  () => Outcomes.MeetsPauseStopHideRequirement,
-                  () => Outcomes.CannotBePaused,
-                ),
+            : Question.of("does-video-require-pause-stop-hide", target).map(
+                (requiresControl) =>
+                  requiresControl
+                    ? Question.of("video-pause-control", target).map(
+                        (control) =>
+                          expectation(
+                            control.isSome(),
+                            () => Outcomes.MeetsPauseStopHideRequirement,
+                            () => Outcomes.CannotBePaused,
+                          ),
+                      )
+                    : Outcomes.DoesNotRequirePauseMechanism,
               ),
         };
       },
@@ -77,9 +80,15 @@ export namespace Outcomes {
     ),
   );
 
+  export const DoesNotRequirePauseMechanism = Ok.of(
+    Diagnostic.of(
+      `The video does not require a pause, stop, or hide mechanism`,
+    ),
+  );
+
   export const MeetsPauseStopHideRequirement = Ok.of(
     Diagnostic.of(
-      `Manual review confirmed that the video meets the pause, stop, or hide requirement`,
+      `Manual review identified a control that pauses, stops, or hides the video and works with the keyboard`,
     ),
   );
 
