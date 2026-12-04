@@ -1,5 +1,31 @@
 # Alfa changelog
 
+## [0.121.0](../../compare/v0.120.0...v0.121.0) (2026-12-04)
+
+### Added
+
+- [@siteimprove/alfa-rules](packages/alfa-rules/CHANGELOG.md#01210): A new experimental rule SIA-R123 is available. It checks that a `<video>` that plays automatically can be paused, stopped or hidden. ([#2198](https://github.com/Siteimprove/alfa/pull/2198))
+
+- [@siteimprove/alfa-rules](packages/alfa-rules/CHANGELOG.md#01210): A new experimental rule SIA-R125 is available. It checks that a form field with a `placeholder` also has a visible label. This is a best practice and maps to no success criterion. ([#2198](https://github.com/Siteimprove/alfa/pull/2198))
+
+- [@siteimprove/alfa-rules](packages/alfa-rules/CHANGELOG.md#01210): A new experimental rule SIA-R126 is available. It checks that an element with an inline click handler can be reached and activated from the keyboard. ([#2198](https://github.com/Siteimprove/alfa/pull/2198))
+
+- [@siteimprove/alfa-rules](packages/alfa-rules/CHANGELOG.md#01210): A new experimental rule SIA-R128 is available. It checks that image links do not rely on a server-side image map, which can only be operated with a pointer. ([#2198](https://github.com/Siteimprove/alfa/pull/2198))
+
+- [@siteimprove/alfa-rules](packages/alfa-rules/CHANGELOG.md#01210): A new experimental rule SIA-R129 is available. It checks that a data table does not fake a caption by merging its first row into a single cell spanning every column. ([#2198](https://github.com/Siteimprove/alfa/pull/2198))
+
+- [@siteimprove/alfa-rules](packages/alfa-rules/CHANGELOG.md#01210): A new experimental rule SIA-R130 is available. It checks that a short paragraph visually set apart from the paragraph that follows it, the way a heading is, is marked up as a heading. ([#2198](https://github.com/Siteimprove/alfa/pull/2198))
+
+- [@siteimprove/alfa-rules](packages/alfa-rules/CHANGELOG.md#01210): A new experimental rule SIA-R131 is available. It checks that each element with the `tab` role has an accessible name. ([#2198](https://github.com/Siteimprove/alfa/pull/2198))
+
+- [@siteimprove/alfa-rules](packages/alfa-rules/CHANGELOG.md#01210): A new experimental rule SIA-R132 is available. It checks that each meter, a native `<meter>` or an element with `role="meter"`, has an accessible name. ([#2198](https://github.com/Siteimprove/alfa/pull/2198))
+
+- [@siteimprove/alfa-rules](packages/alfa-rules/CHANGELOG.md#01210): A new experimental rule SIA-R133 is available. It checks that an `id` referenced by ARIA relationship attributes, `<label for>`, `<output for>`, `list` or `form` is carried by only one element in its tree. ([#2198](https://github.com/Siteimprove/alfa/pull/2198))
+
+- [@siteimprove/alfa-rules](packages/alfa-rules/CHANGELOG.md#01210): A new experimental rule SIA-R134 is available. It checks that `aria-braillelabel` and `aria-brailleroledescription` only refine an equivalent that exists for non-braille output. ([#2198](https://github.com/Siteimprove/alfa/pull/2198))
+
+- [@siteimprove/alfa-rules](packages/alfa-rules/CHANGELOG.md#01210): A new experimental rule SIA-R136 is available. It checks that each progress bar, an element with the `progressbar` role or a native `<progress>`, has an accessible name. ([#2198](https://github.com/Siteimprove/alfa/pull/2198))
+
 ## [0.120.0](../../compare/v0.119.0...v0.120.0) (2026-10-21)
 
 ### Breaking

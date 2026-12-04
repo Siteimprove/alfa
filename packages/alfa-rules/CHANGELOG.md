@@ -1,5 +1,51 @@
 # @siteimprove/alfa-rules
 
+## 0.121.0
+
+### Minor Changes
+
+- **Added:** A new experimental rule SIA-R123 is available. It checks that a `<video>` that plays automatically can be paused, stopped or hidden. ([#2198](https://github.com/Siteimprove/alfa/pull/2198))
+
+  A video with `autoplay` and native `controls` passes. One with `loop` and no `controls` fails, since looping motion always exceeds the five-second threshold of Success Criterion 2.2.2. One with neither is reported for review, because its duration cannot be read from markup. `muted` does not change the outcome, and `<marquee>` and `<blink>` are left to SIA-R70.
+
+- **Added:** A new experimental rule SIA-R125 is available. It checks that a form field with a `placeholder` also has a visible label. This is a best practice and maps to no success criterion. ([#2198](https://github.com/Siteimprove/alfa/pull/2198))
+
+  A label source is a `<label>` whose labeled control is the field, following HTML's rules for `for` and for wrapping labels, or an element the field references with `aria-labelledby`. The source counts only when its visible inner text is not whitespace, so hidden or visually hidden labels do not. `aria-label` and `title` are not visible and do not count, although accessible name computation accepts them, which is the gap the rule covers. Applies to `<input>` and `<textarea>` except hidden, submit, reset, button and image inputs.
+
+- **Added:** A new experimental rule SIA-R126 is available. It checks that an element with an inline click handler can be reached and activated from the keyboard. ([#2198](https://github.com/Siteimprove/alfa/pull/2198))
+
+  Applies to elements with an `onclick`, `onmousedown` or `onmouseup` attribute that are not natively interactive, are not programmatically hidden, and do not merely delegate clicks from controls inside them. A target passes with an interactive role, a `tabindex` other than `-1` and an inline key handler. One with role and `tabindex` but no key handler, or one whose class marks it as a modal backdrop, is reported for review. Listeners attached with script are not visible to the rule.
+
+- **Added:** A new experimental rule SIA-R128 is available. It checks that image links do not rely on a server-side image map, which can only be operated with a pointer. ([#2198](https://github.com/Siteimprove/alfa/pull/2198))
+
+  Applies to an `<img ismap>` inside an `<a href>`. The target is reported for review when its link sits beside two or more other links in the same container, which may be the redundant text links WCAG accepts; otherwise it fails. The rule has no passed outcome.
+
+- **Added:** A new experimental rule SIA-R129 is available. It checks that a data table does not fake a caption by merging its first row into a single cell spanning every column. ([#2198](https://github.com/Siteimprove/alfa/pull/2198))
+
+  Applies to a `<table>` with the `table` role, at least two rows and columns, no title from `<caption>`, `aria-label`, `aria-labelledby` or a `<figcaption>`, and that is a data table by axe-core's heuristics. Layout tables, including those with ten or fewer cells and no header markup, are not applicable.
+
+- **Added:** A new experimental rule SIA-R130 is available. It checks that a short paragraph visually set apart from the paragraph that follows it, the way a heading is, is marked up as a heading. ([#2198](https://github.com/Siteimprove/alfa/pull/2198))
+
+  Applies to a `<p>` without a heading role whose text has fewer than two sentence terminators and that is followed by another `<p>` in the same parent. It fails when its font is markedly heavier, larger or slanted compared with the following paragraph and its text is shorter. Bold at body size alone never fails. Paragraphs inside a `<blockquote>`, after a short paragraph in the same styling, or longer than half the following paragraph are reported for review.
+
+- **Added:** A new experimental rule SIA-R131 is available. It checks that each element with the `tab` role has an accessible name. ([#2198](https://github.com/Siteimprove/alfa/pull/2198))
+
+- **Added:** A new experimental rule SIA-R132 is available. It checks that each meter, a native `<meter>` or an element with `role="meter"`, has an accessible name. ([#2198](https://github.com/Siteimprove/alfa/pull/2198))
+
+  A native `<meter>` associated with a non-empty `<label>` counts as named, as a workaround until alfa-aria computes that name itself. A hidden `<label>` does not name the meter, following HTML-AAM.
+
+- **Added:** A new experimental rule SIA-R133 is available. It checks that an `id` referenced by ARIA relationship attributes, `<label for>`, `<output for>`, `list` or `form` is carried by only one element in its tree. ([#2198](https://github.com/Siteimprove/alfa/pull/2198))
+
+  Each group of elements sharing a referenced `id` in one document or shadow root is a test target. It fails when the first element in tree order, the one every reference resolves to, is not visible, is programmatically hidden, or differs from a later element in name or text. Identical visible clones are reported for review. Ids referenced only by `headers` attributes are left to SIA-R45, and fragment links are not references.
+
+- **Added:** A new experimental rule SIA-R134 is available. It checks that `aria-braillelabel` and `aria-brailleroledescription` only refine an equivalent that exists for non-braille output. ([#2198](https://github.com/Siteimprove/alfa/pull/2198))
+
+  An element with a non-empty `aria-braillelabel` needs an accessible name, and one with a non-empty `aria-brailleroledescription` needs a non-empty `aria-roledescription`. A missing equivalent is reported for review rather than failed.
+
+- **Added:** A new experimental rule SIA-R136 is available. It checks that each progress bar, an element with the `progressbar` role or a native `<progress>`, has an accessible name. ([#2198](https://github.com/Siteimprove/alfa/pull/2198))
+
+  A native `<progress>` associated with a non-empty `<label>` counts as named, as a workaround until alfa-aria computes that name itself.
+
 ## 0.120.0
 
 ### Minor Changes

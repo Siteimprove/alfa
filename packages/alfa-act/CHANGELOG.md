@@ -1,5 +1,7 @@
 # @siteimprove/alfa-act
 
+## 0.121.0
+
 ## 0.120.0
 
 ### Minor Changes
