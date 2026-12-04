@@ -311,7 +311,7 @@ export namespace Question {
     "video-pause-control": {
       type: "node",
       message:
-        "Select a control that pauses, stops, or hides this video. Test it with the keyboard. A paused video must stay paused while you use the rest of the page. Choose none if no method works. If a method works but has no control to select, leave this unanswered.",
+        "Which control pauses, stops, or hides this video? Test it with the keyboard. If you pause the video, check that it stays paused while you use the page. Choose none only if no method works.",
     },
   } as const;
 }

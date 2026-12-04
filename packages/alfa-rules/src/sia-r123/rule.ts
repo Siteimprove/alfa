@@ -21,19 +21,11 @@ const isAutoplayVideo = and(
   hasAttribute("autoplay"),
 );
 
-/**
- * Native controls are the pause mechanism a static engine can recognise.
- */
 const hasControls = hasAttribute("controls");
 
 /**
- * Autoplaying video needs a way to pause, stop, or hide non-essential motion
- * lasting more than five seconds alongside other content.
- *
- * Native controls provide the recognised pause mechanism. Without them, ask
- * whether a mechanism is required, then ask the reviewer to select and test it.
- * The selected node can be retained as a reference by consumers such as Dory.
- * An unanswered question does not establish a failure.
+ * The specification assumes native controls are usable. For custom controls,
+ * the reviewer checks actual playback and whether the control works.
  */
 export default Rule.Atomic.of<Page, Element, Question.Metadata>({
   uri: "https://alfa.siteimprove.com/rules/sia-r123",
