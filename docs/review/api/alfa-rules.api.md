@@ -450,11 +450,11 @@ export namespace Question {
         };
         readonly "does-video-require-pause-stop-hide": {
             readonly type: "boolean";
-            readonly message: "Does this video require a pause, stop, or hide control? Answer yes if its motion starts automatically, lasts more than five seconds, is presented alongside other content, and is not essential. Otherwise, answer no.";
+            readonly message: "Does this video start moving on its own and keep moving for more than five seconds alongside other content? Count time spent looping. Answer no if the motion is essential to the activity.";
         };
         readonly "video-pause-control": {
             readonly type: "node";
-            readonly message: "Where is the control that pauses, stops, or hides this video? Test it, including with the keyboard, and check that pausing persists while using the rest of the page. Answer that there is none if no usable control exists.";
+            readonly message: "Select a control that pauses, stops, or hides this video. Test it with the keyboard. A paused video must stay paused while you use the rest of the page. Choose none if no method works. If a method works but has no control to select, leave this unanswered.";
         };
     };
         {};
