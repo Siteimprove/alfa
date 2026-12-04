@@ -77,23 +77,56 @@ const _default_11: Rule.Atomic<Page, Element_2<string>, {}, Element_2<string>>;
 // @public
 const _default_12: Rule.Atomic<Page, Element_2<string>, {}, Element_2<string>>;
 
-// @public @deprecated (undocumented)
+// @public
 const _default_13: Rule.Atomic<Page, Element_2<string>, {}, Element_2<string>>;
 
-// @public @deprecated (undocumented)
+// @public
 const _default_14: Rule.Atomic<Page, Element_2<string>, {}, Element_2<string>>;
 
-// @public @deprecated (undocumented)
-const _default_15: Rule.Atomic<Page, Element_2<string>, Question.Metadata, Element_2<string>>;
+// @public
+const _default_15: Rule.Atomic<Page, Element_2<string>, {}, Element_2<string>>;
 
-// @public @deprecated (undocumented)
-const _default_16: Rule.Atomic<Page, Element_2<string>, Question.Metadata, Element_2<string>>;
+// @public
+const _default_16: Rule.Atomic<Page, Element_2<string>, {}, Element_2<string>>;
 
-// @public @deprecated (undocumented)
-const _default_17: Rule.Atomic<Page, Text_2, {}, Text_2>;
+// @public
+const _default_17: Rule.Atomic<Page, Element_2<string>, {}, Element_2<string>>;
+
+// @public
+const _default_18: Rule.Atomic<Page, Element_2<string>, {}, Element_2<string>>;
+
+// @public
+const _default_19: Rule.Atomic<Page, Element_2<string>, {}, Element_2<string>>;
 
 // @public
 const _default_2: Rule.Atomic<Page, Document_2, Question.Metadata, Element_2<string>>;
+
+// @public
+const _default_20: Rule.Atomic<Page, Element_2<string>, {}, Element_2<string>>;
+
+// @public
+const _default_21: Rule.Atomic<Page, Group<Element_2<string>>, {}, Group<Element_2<string>>>;
+
+// @public
+const _default_22: Rule.Atomic<Page, Element_2<string>, {}, Element_2<string>>;
+
+// @public
+const _default_23: Rule.Atomic<Page, Element_2<string>, {}, Element_2<string>>;
+
+// @public @deprecated (undocumented)
+const _default_24: Rule.Atomic<Page, Element_2<string>, {}, Element_2<string>>;
+
+// @public @deprecated (undocumented)
+const _default_25: Rule.Atomic<Page, Element_2<string>, {}, Element_2<string>>;
+
+// @public @deprecated (undocumented)
+const _default_26: Rule.Atomic<Page, Element_2<string>, Question.Metadata, Element_2<string>>;
+
+// @public @deprecated (undocumented)
+const _default_27: Rule.Atomic<Page, Element_2<string>, Question.Metadata, Element_2<string>>;
+
+// @public @deprecated (undocumented)
+const _default_28: Rule.Atomic<Page, Text_2, {}, Text_2>;
 
 // @public
 const _default_3: Rule.Atomic<Page, Element_2<string>, Question.Metadata, Node_2 | Array_2<Node_2>>;
@@ -118,11 +151,11 @@ const _default_9: Rule.Atomic<Page, Element_2<string>, Question.Metadata, Elemen
 
 declare namespace deprecatedRules {
     export {
-        _default_13 as DR3,
-        _default_14 as DR6,
-        _default_15 as DR34,
-        _default_16 as DR36,
-        _default_17 as DR83
+        _default_24 as DR3,
+        _default_25 as DR6,
+        _default_26 as DR34,
+        _default_27 as DR36,
+        _default_28 as DR83
     }
 }
 export { deprecatedRules }
@@ -164,7 +197,18 @@ declare namespace experimentalRules {
         _default_9 as R117,
         _default_10 as R118,
         _default_11 as R121,
-        _default_12 as R122
+        _default_12 as R122,
+        _default_13 as R123,
+        _default_14 as R125,
+        _default_15 as R126,
+        _default_16 as R128,
+        _default_17 as R129,
+        _default_18 as R130,
+        _default_19 as R131,
+        _default_20 as R132,
+        _default_21 as R133,
+        _default_22 as R134,
+        _default_23 as R136
     }
 }
 export { experimentalRules }
