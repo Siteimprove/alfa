@@ -18,13 +18,15 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
   "exit_src/sia-r66";
   "src/common/applicability/non-disabled-texts.ts";
   "src/common/expectation/contrast.ts";
+  "exit_src/sia-r134";
   "exit_src/sia-r14";
   "exit_src/sia-r47";
+  "exit_src/sia-r133";
+  "src/common/diagnostic/with-bad-elements.ts";
   "exit_src/sia-r61";
   "exit_src/sia-r77";
   "exit_src/sia-r118";
   "exit_src/sia-r121";
-  "src/common/diagnostic/with-bad-elements.ts";
   "exit_src/sia-r2";
   "exit_src/sia-r122";
   "exit_src/sia-r38";
@@ -235,7 +237,10 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
   "src/common/diagnostic/with-name.ts";
   "exit_src/sia-r59";
   "exit_src/sia-r73";
+  "exit_src/sia-r125";
+  "src/common/predicate/is-named-by-label.ts";
   "exit_src/sia-r70";
+  "exit_src/sia-r126";
   "exit_src/sia-r5";
   "exit_src/sia-r48";
   "exit_src/sia-r101";
@@ -255,6 +260,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
   "src/common/diagnostic/with-role.ts";
   "exit_src/sia-r110";
   "exit_src/sia-dr6";
+  "exit_src/sia-r129";
   "exit_src/sia-r9";
   "src/common/expectation/get-refresh-time.ts";
   "src/common/outcome/refresh-delay.ts";
@@ -288,11 +294,13 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
   "exit_src/sia-r117";
   "exit_src/sia-r75";
   "exit_src/common/predicate";
+  "exit_src/sia-r123";
   "exit_src/sia-r39";
   "src/common/dom/get-interposed-descendant.ts";
   "exit_src/common/dom/get-colors";
   "exit_src/sia-r72";
   "exit_src/sia-r7";
+  "exit_src/sia-r136";
   "exit_src/sia-r28";
   "exit_src/sia-r42";
   "exit_src/sia-r64";
@@ -302,6 +310,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
   "exit_src/sia-r41";
   "exit_src/sia-r44";
   "src/sia-r62/diagnostics.ts";
+  "exit_src/sia-r130";
   "exit_src/sia-r17";
   "exit_src/common/dom";
   "name_src/common/applicability";
@@ -322,7 +331,9 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
   "src/common/dom/get-colors/get-foreground.ts";
   "src/common/dom/get-colors/get-layers.ts";
   "exit_src/sia-r90";
+  "exit_src/sia-r128";
   "exit_src/sia-r60";
+  "exit_src/sia-r132";
   "exit_src/sia-r46";
   "exit_src/sia-r15";
   "src/sia-dr3/rule.ts";
@@ -337,6 +348,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
   "name_src/sia-dr83";
   "exit_src/sia-r45";
   "exit_src/sia-r63";
+  "exit_src/sia-r131";
   "src/common/predicate/is-aria-controls-optional.ts";
   "exit_src/sia-r16";
   "exit_src/sia-r57";
@@ -371,6 +383,28 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
   "name_src/sia-r121";
   "src/sia-r122/rule.ts";
   "name_src/sia-r122";
+  "src/sia-r123/rule.ts";
+  "name_src/sia-r123";
+  "src/sia-r125/rule.ts";
+  "name_src/sia-r125";
+  "src/sia-r126/rule.ts";
+  "name_src/sia-r126";
+  "src/sia-r128/rule.ts";
+  "name_src/sia-r128";
+  "src/sia-r129/rule.ts";
+  "name_src/sia-r129";
+  "src/sia-r130/rule.ts";
+  "name_src/sia-r130";
+  "src/sia-r131/rule.ts";
+  "name_src/sia-r131";
+  "src/sia-r132/rule.ts";
+  "name_src/sia-r132";
+  "src/sia-r133/rule.ts";
+  "name_src/sia-r133";
+  "src/sia-r134/rule.ts";
+  "name_src/sia-r134";
+  "src/sia-r136/rule.ts";
+  "name_src/sia-r136";
   "src/sia-r82/rule.ts";
   "name_src/sia-r82";
   "src/sia-r98/rule.ts";
@@ -407,7 +441,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
       "name_src" [
         penwidth = 5;
         shape = "rectangle";
-        color = "#79ff00";
+        color = "#5fff00";
         label = "src";
       ];
       "exit_src" [
@@ -421,7 +455,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
       ];
       "src/index.ts" [
         label = "index.ts";
-        color = "#79ff00";
+        color = "#5fff00";
         penwidth = 5;
       ];
       "src/deprecated.ts" [
@@ -436,7 +470,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r13" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#00f2ff";
+          color = "#00e1ff";
           label = "sia-r13";
         ];
         "exit_src/sia-r13" [
@@ -455,7 +489,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r109" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#00d8ff";
+          color = "#00beff";
           label = "sia-r109";
         ];
         "exit_src/sia-r109" [
@@ -474,7 +508,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r40" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#00cbff";
+          color = "#00b2ff";
           label = "sia-r40";
         ];
         "exit_src/sia-r40" [
@@ -493,7 +527,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/common" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#2bff00";
+          color = "#18ff00";
           label = "common";
         ];
         "exit_src/common" [
@@ -511,7 +545,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
           "name_src/common/dom" [
             penwidth = 5;
             shape = "rectangle";
-            color = "#93ff00";
+            color = "#82ff00";
             label = "dom";
           ];
           "exit_src/common/dom" [
@@ -537,7 +571,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
             "name_src/common/dom/get-colors" [
               penwidth = 5;
               shape = "rectangle";
-              color = "#fff600";
+              color = "#fff900";
               label = "get-colors";
             ];
             "exit_src/common/dom/get-colors" [
@@ -599,7 +633,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
           "name_src/common/outcome" [
             penwidth = 5;
             shape = "rectangle";
-            color = "#5200ff";
+            color = "#6b00ff";
             label = "outcome";
           ];
           "exit_src/common/outcome" [
@@ -630,7 +664,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
           "name_src/common/predicate" [
             penwidth = 5;
             shape = "rectangle";
-            color = "#0030ff";
+            color = "#000cff";
             label = "predicate";
           ];
           "exit_src/common/predicate" [
@@ -654,6 +688,9 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
           "src/common/predicate/is-aria-controls-optional.ts" [
             label = "is-aria-controls-optional.ts";
           ];
+          "src/common/predicate/is-named-by-label.ts" [
+            label = "is-named-by-label.ts";
+          ];
           "src/common/predicate/reference-same-resource.ts" -> "exit_src/common/predicate" [
             style = "invis";
           ];
@@ -672,6 +709,9 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
           "src/common/predicate/is-aria-controls-optional.ts" -> "exit_src/common/predicate" [
             style = "invis";
           ];
+          "src/common/predicate/is-named-by-label.ts" -> "exit_src/common/predicate" [
+            style = "invis";
+          ];
         }
         subgraph "cluster_src/common/diagnostic" {
           color = "#000000";
@@ -679,7 +719,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
           "name_src/common/diagnostic" [
             penwidth = 5;
             shape = "rectangle";
-            color = "#0097ff";
+            color = "#0077ff";
             label = "diagnostic";
           ];
           "exit_src/common/diagnostic" [
@@ -734,7 +774,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
           "name_src/common/expectation" [
             penwidth = 5;
             shape = "rectangle";
-            color = "#fbff00";
+            color = "#f9ff00";
             label = "expectation";
           ];
           "exit_src/common/expectation" [
@@ -783,7 +823,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
           "name_src/common/applicability" [
             penwidth = 5;
             shape = "rectangle";
-            color = "#ff009c";
+            color = "#ff008e";
             label = "applicability";
           ];
           "exit_src/common/applicability" [
@@ -840,7 +880,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
           "name_src/common/act" [
             penwidth = 5;
             shape = "rectangle";
-            color = "#8600ff";
+            color = "#9a00ff";
             label = "act";
           ];
           "exit_src/common/act" [
@@ -860,7 +900,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
           ];
           "src/common/act/index.ts" [
             label = "index.ts";
-            color = "#8600ff";
+            color = "#9a00ff";
             penwidth = 5;
           ];
           "src/common/act/diagnostic.ts" [
@@ -1002,6 +1042,9 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "exit_src/common/expectation" -> "exit_src/common" [
           style = "invis";
         ];
+        "exit_src/common/predicate" -> "exit_src/common" [
+          style = "invis";
+        ];
         "exit_src/common/applicability" -> "exit_src/common" [
           style = "invis";
         ];
@@ -1027,7 +1070,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r66" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#00beff";
+          color = "#00a6ff";
           label = "sia-r66";
         ];
         "exit_src/sia-r66" [
@@ -1040,13 +1083,32 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
           style = "invis";
         ];
       }
+      subgraph "cluster_src/sia-r134" {
+        color = "#000000";
+        label = "";
+        "name_src/sia-r134" [
+          penwidth = 5;
+          shape = "rectangle";
+          color = "#00caff";
+          label = "sia-r134";
+        ];
+        "exit_src/sia-r134" [
+          style = "invis";
+        ];
+        "src/sia-r134/rule.ts" [
+          label = "rule.ts";
+        ];
+        "src/sia-r134/rule.ts" -> "exit_src/sia-r134" [
+          style = "invis";
+        ];
+      }
       subgraph "cluster_src/sia-r14" {
         color = "#000000";
         label = "";
         "name_src/sia-r14" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#00b1ff";
+          color = "#009aff";
           label = "sia-r14";
         ];
         "exit_src/sia-r14" [
@@ -1065,7 +1127,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r47" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#00a4ff";
+          color = "#0082ff";
           label = "sia-r47";
         ];
         "exit_src/sia-r47" [
@@ -1078,13 +1140,32 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
           style = "invis";
         ];
       }
+      subgraph "cluster_src/sia-r133" {
+        color = "#000000";
+        label = "";
+        "name_src/sia-r133" [
+          penwidth = 5;
+          shape = "rectangle";
+          color = "#008eff";
+          label = "sia-r133";
+        ];
+        "exit_src/sia-r133" [
+          style = "invis";
+        ];
+        "src/sia-r133/rule.ts" [
+          label = "rule.ts";
+        ];
+        "src/sia-r133/rule.ts" -> "exit_src/sia-r133" [
+          style = "invis";
+        ];
+      }
       subgraph "cluster_src/sia-r61" {
         color = "#000000";
         label = "";
         "name_src/sia-r61" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#008aff";
+          color = "#006bff";
           label = "sia-r61";
         ];
         "exit_src/sia-r61" [
@@ -1103,7 +1184,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r77" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff00b6";
+          color = "#ff00a6";
           label = "sia-r77";
         ];
         "exit_src/sia-r77" [
@@ -1122,7 +1203,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r118" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff00a9";
+          color = "#ff009a";
           label = "sia-r118";
         ];
         "exit_src/sia-r118" [
@@ -1141,7 +1222,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r121" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff00cf";
+          color = "#ff00be";
           label = "sia-r121";
         ];
         "exit_src/sia-r121" [
@@ -1160,7 +1241,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r2" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff00c2";
+          color = "#ff00b2";
           label = "sia-r2";
         ];
         "exit_src/sia-r2" [
@@ -1179,7 +1260,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r122" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#0023ff";
+          color = "#0000ff";
           label = "sia-r122";
         ];
         "exit_src/sia-r122" [
@@ -1198,7 +1279,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r38" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#0009ff";
+          color = "#1800ff";
           label = "sia-r38";
         ];
         "exit_src/sia-r38" [
@@ -1217,7 +1298,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/tags" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff00f6";
+          color = "#ff00e1";
           label = "tags";
         ];
         "exit_src/tags" [
@@ -1225,7 +1306,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         ];
         "src/tags/index.ts" [
           label = "index.ts";
-          color = "#ff00f6";
+          color = "#ff00e1";
           penwidth = 5;
         ];
         "src/tags/scope.ts" [
@@ -1256,7 +1337,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r74" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#003dff";
+          color = "#0018ff";
           label = "sia-r74";
         ];
         "exit_src/sia-r74" [
@@ -1275,7 +1356,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r1" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#0016ff";
+          color = "#0c00ff";
           label = "sia-r1";
         ];
         "exit_src/sia-r1" [
@@ -1294,7 +1375,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r4" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#1100ff";
+          color = "#2f00ff";
           label = "sia-r4";
         ];
         "exit_src/sia-r4" [
@@ -1313,7 +1394,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/requirements" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#00e5ff";
+          color = "#00d5ff";
           label = "requirements";
         ];
         "exit_src/requirements" [
@@ -1324,7 +1405,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         ];
         "src/requirements/index.ts" [
           label = "index.ts";
-          color = "#00e5ff";
+          color = "#00d5ff";
           penwidth = 5;
         ];
         "src/requirements/aria.ts" [
@@ -1346,7 +1427,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r71" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#0400ff";
+          color = "#2400ff";
           label = "sia-r71";
         ];
         "exit_src/sia-r71" [
@@ -1365,7 +1446,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-dr36" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#3800ff";
+          color = "#5300ff";
           label = "sia-dr36";
         ];
         "exit_src/sia-dr36" [
@@ -1384,7 +1465,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r21" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#2b00ff";
+          color = "#4700ff";
           label = "sia-r21";
         ];
         "exit_src/sia-r21" [
@@ -1403,7 +1484,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r18" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#4500ff";
+          color = "#5f00ff";
           label = "sia-r18";
         ];
         "exit_src/sia-r18" [
@@ -1422,7 +1503,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r87" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#1e00ff";
+          color = "#3b00ff";
           label = "sia-r87";
         ];
         "exit_src/sia-r87" [
@@ -1441,7 +1522,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r59" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#00ffe5";
+          color = "#00ffed";
           label = "sia-r59";
         ];
         "exit_src/sia-r59" [
@@ -1460,7 +1541,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r73" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#00ffd8";
+          color = "#00ffe1";
           label = "sia-r73";
         ];
         "exit_src/sia-r73" [
@@ -1473,13 +1554,32 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
           style = "invis";
         ];
       }
+      subgraph "cluster_src/sia-r125" {
+        color = "#000000";
+        label = "";
+        "name_src/sia-r125" [
+          penwidth = 5;
+          shape = "rectangle";
+          color = "#00fff9";
+          label = "sia-r125";
+        ];
+        "exit_src/sia-r125" [
+          style = "invis";
+        ];
+        "src/sia-r125/rule.ts" [
+          label = "rule.ts";
+        ];
+        "src/sia-r125/rule.ts" -> "exit_src/sia-r125" [
+          style = "invis";
+        ];
+      }
       subgraph "cluster_src/sia-r70" {
         color = "#000000";
         label = "";
         "name_src/sia-r70" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#6cff00";
+          color = "#53ff00";
           label = "sia-r70";
         ];
         "exit_src/sia-r70" [
@@ -1492,13 +1592,32 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
           style = "invis";
         ];
       }
+      subgraph "cluster_src/sia-r126" {
+        color = "#000000";
+        label = "";
+        "name_src/sia-r126" [
+          penwidth = 5;
+          shape = "rectangle";
+          color = "#77ff00";
+          label = "sia-r126";
+        ];
+        "exit_src/sia-r126" [
+          style = "invis";
+        ];
+        "src/sia-r126/rule.ts" [
+          label = "rule.ts";
+        ];
+        "src/sia-r126/rule.ts" -> "exit_src/sia-r126" [
+          style = "invis";
+        ];
+      }
       subgraph "cluster_src/sia-r5" {
         color = "#000000";
         label = "";
         "name_src/sia-r5" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#86ff00";
+          color = "#6bff00";
           label = "sia-r5";
         ];
         "exit_src/sia-r5" [
@@ -1517,7 +1636,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r48" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#45ff00";
+          color = "#2fff00";
           label = "sia-r48";
         ];
         "exit_src/sia-r48" [
@@ -1536,7 +1655,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r101" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#52ff00";
+          color = "#3bff00";
           label = "sia-r101";
         ];
         "exit_src/sia-r101" [
@@ -1555,7 +1674,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r84" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#5fff00";
+          color = "#47ff00";
           label = "sia-r84";
         ];
         "exit_src/sia-r84" [
@@ -1574,7 +1693,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r62" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ffdc00";
+          color = "#ffe100";
           label = "sia-r62";
         ];
         "exit_src/sia-r62" [
@@ -1605,7 +1724,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r22" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#38ff00";
+          color = "#24ff00";
           label = "sia-r22";
         ];
         "exit_src/sia-r22" [
@@ -1624,7 +1743,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r69" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#1eff00";
+          color = "#0cff00";
           label = "sia-r69";
         ];
         "exit_src/sia-r69" [
@@ -1643,7 +1762,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r25" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#11ff00";
+          color = "#00ff00";
           label = "sia-r25";
         ];
         "exit_src/sia-r25" [
@@ -1662,7 +1781,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r33" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#0049ff";
+          color = "#0024ff";
           label = "sia-r33";
         ];
         "exit_src/sia-r33" [
@@ -1681,7 +1800,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r91" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#0056ff";
+          color = "#003bff";
           label = "sia-r91";
         ];
         "exit_src/sia-r91" [
@@ -1700,7 +1819,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r55" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#0070ff";
+          color = "#0053ff";
           label = "sia-r55";
         ];
         "exit_src/sia-r55" [
@@ -1719,7 +1838,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r110" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#007dff";
+          color = "#005fff";
           label = "sia-r110";
         ];
         "exit_src/sia-r110" [
@@ -1738,7 +1857,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-dr6" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#0063ff";
+          color = "#0047ff";
           label = "sia-dr6";
         ];
         "exit_src/sia-dr6" [
@@ -1751,13 +1870,32 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
           style = "invis";
         ];
       }
+      subgraph "cluster_src/sia-r129" {
+        color = "#000000";
+        label = "";
+        "name_src/sia-r129" [
+          penwidth = 5;
+          shape = "rectangle";
+          color = "#002fff";
+          label = "sia-r129";
+        ];
+        "exit_src/sia-r129" [
+          style = "invis";
+        ];
+        "src/sia-r129/rule.ts" [
+          label = "rule.ts";
+        ];
+        "src/sia-r129/rule.ts" -> "exit_src/sia-r129" [
+          style = "invis";
+        ];
+      }
       subgraph "cluster_src/sia-r9" {
         color = "#000000";
         label = "";
         "name_src/sia-r9" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#00ff70";
+          color = "#00ff82";
           label = "sia-r9";
         ];
         "exit_src/sia-r9" [
@@ -1776,7 +1914,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r92" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#00ff63";
+          color = "#00ff77";
           label = "sia-r92";
         ];
         "exit_src/sia-r92" [
@@ -1795,7 +1933,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-er8" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#00ff3d";
+          color = "#00ff53";
           label = "sia-er8";
         ];
         "exit_src/sia-er8" [
@@ -1814,7 +1952,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r56" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#00ff56";
+          color = "#00ff6b";
           label = "sia-r56";
         ];
         "exit_src/sia-r56" [
@@ -1833,7 +1971,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r30" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#00ff30";
+          color = "#00ff47";
           label = "sia-r30";
         ];
         "exit_src/sia-r30" [
@@ -1852,7 +1990,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r113" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#00ff49";
+          color = "#00ff5f";
           label = "sia-r113";
         ];
         "exit_src/sia-r113" [
@@ -1871,7 +2009,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r53" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#00ffb1";
+          color = "#00ffbe";
           label = "sia-r53";
         ];
         "exit_src/sia-r53" [
@@ -1890,7 +2028,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-er87" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#00ff7d";
+          color = "#00ff8e";
           label = "sia-er87";
         ];
         "exit_src/sia-er87" [
@@ -1909,7 +2047,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r35" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#00ff8a";
+          color = "#00ff9a";
           label = "sia-r35";
         ];
         "exit_src/sia-r35" [
@@ -1928,7 +2066,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r79" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#00ff97";
+          color = "#00ffa6";
           label = "sia-r79";
         ];
         "exit_src/sia-r79" [
@@ -1947,7 +2085,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r116" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#00ffa4";
+          color = "#00ffb2";
           label = "sia-r116";
         ];
         "exit_src/sia-r116" [
@@ -1966,7 +2104,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r98" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#00ffcb";
+          color = "#00ffd5";
           label = "sia-r98";
         ];
         "exit_src/sia-r98" [
@@ -1985,7 +2123,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r76" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#00ffbe";
+          color = "#00ffca";
           label = "sia-r76";
         ];
         "exit_src/sia-r76" [
@@ -2004,7 +2142,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r37" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#adff00";
+          color = "#9aff00";
           label = "sia-r37";
         ];
         "exit_src/sia-r37" [
@@ -2023,7 +2161,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r95" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#baff00";
+          color = "#a6ff00";
           label = "sia-r95";
         ];
         "exit_src/sia-r95" [
@@ -2042,7 +2180,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r114" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#a0ff00";
+          color = "#8eff00";
           label = "sia-r114";
         ];
         "exit_src/sia-r114" [
@@ -2061,7 +2199,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r96" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff2700";
+          color = "#ff2f00";
           label = "sia-r96";
         ];
         "exit_src/sia-r96" [
@@ -2080,7 +2218,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r78" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff3400";
+          color = "#ff3b00";
           label = "sia-r78";
         ];
         "exit_src/sia-r78" [
@@ -2099,7 +2237,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r117" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff4100";
+          color = "#ff4700";
           label = "sia-r117";
         ];
         "exit_src/sia-r117" [
@@ -2118,7 +2256,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r75" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff5b00";
+          color = "#ff6b00";
           label = "sia-r75";
         ];
         "exit_src/sia-r75" [
@@ -2131,13 +2269,32 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
           style = "invis";
         ];
       }
+      subgraph "cluster_src/sia-r123" {
+        color = "#000000";
+        label = "";
+        "name_src/sia-r123" [
+          penwidth = 5;
+          shape = "rectangle";
+          color = "#ff5300";
+          label = "sia-r123";
+        ];
+        "exit_src/sia-r123" [
+          style = "invis";
+        ];
+        "src/sia-r123/rule.ts" [
+          label = "rule.ts";
+        ];
+        "src/sia-r123/rule.ts" -> "exit_src/sia-r123" [
+          style = "invis";
+        ];
+      }
       subgraph "cluster_src/sia-r39" {
         color = "#000000";
         label = "";
         "name_src/sia-r39" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff4e00";
+          color = "#ff5f00";
           label = "sia-r39";
         ];
         "exit_src/sia-r39" [
@@ -2156,7 +2313,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r72" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff7500";
+          color = "#ff8200";
           label = "sia-r72";
         ];
         "exit_src/sia-r72" [
@@ -2175,7 +2332,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r7" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff6800";
+          color = "#ff7700";
           label = "sia-r7";
         ];
         "exit_src/sia-r7" [
@@ -2188,13 +2345,32 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
           style = "invis";
         ];
       }
+      subgraph "cluster_src/sia-r136" {
+        color = "#000000";
+        label = "";
+        "name_src/sia-r136" [
+          penwidth = 5;
+          shape = "rectangle";
+          color = "#00ff24";
+          label = "sia-r136";
+        ];
+        "exit_src/sia-r136" [
+          style = "invis";
+        ];
+        "src/sia-r136/rule.ts" [
+          label = "rule.ts";
+        ];
+        "src/sia-r136/rule.ts" -> "exit_src/sia-r136" [
+          style = "invis";
+        ];
+      }
       subgraph "cluster_src/sia-r28" {
         color = "#000000";
         label = "";
         "name_src/sia-r28" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#00ff23";
+          color = "#00ff3b";
           label = "sia-r28";
         ];
         "exit_src/sia-r28" [
@@ -2213,7 +2389,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r42" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#00ff16";
+          color = "#00ff2f";
           label = "sia-r42";
         ];
         "exit_src/sia-r42" [
@@ -2232,7 +2408,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r64" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#04ff00";
+          color = "#00ff0c";
           label = "sia-r64";
         ];
         "exit_src/sia-r64" [
@@ -2251,7 +2427,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r11" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#00ff09";
+          color = "#00ff18";
           label = "sia-r11";
         ];
         "exit_src/sia-r11" [
@@ -2270,7 +2446,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r12" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ffc200";
+          color = "#ffca00";
           label = "sia-r12";
         ];
         "exit_src/sia-r12" [
@@ -2289,7 +2465,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r67" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ffb600";
+          color = "#ffbe00";
           label = "sia-r67";
         ];
         "exit_src/sia-r67" [
@@ -2308,7 +2484,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r41" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ffa900";
+          color = "#ffb200";
           label = "sia-r41";
         ];
         "exit_src/sia-r41" [
@@ -2327,7 +2503,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r44" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ffcf00";
+          color = "#ffd500";
           label = "sia-r44";
         ];
         "exit_src/sia-r44" [
@@ -2340,13 +2516,32 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
           style = "invis";
         ];
       }
+      subgraph "cluster_src/sia-r130" {
+        color = "#000000";
+        label = "";
+        "name_src/sia-r130" [
+          penwidth = 5;
+          shape = "rectangle";
+          color = "#edff00";
+          label = "sia-r130";
+        ];
+        "exit_src/sia-r130" [
+          style = "invis";
+        ];
+        "src/sia-r130/rule.ts" [
+          label = "rule.ts";
+        ];
+        "src/sia-r130/rule.ts" -> "exit_src/sia-r130" [
+          style = "invis";
+        ];
+      }
       subgraph "cluster_src/sia-r17" {
         color = "#000000";
         label = "";
         "name_src/sia-r17" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ffe900";
+          color = "#ffed00";
           label = "sia-r17";
         ];
         "exit_src/sia-r17" [
@@ -2365,7 +2560,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r32" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#e1ff00";
+          color = "#caff00";
           label = "sia-r32";
         ];
         "exit_src/sia-r32" [
@@ -2384,7 +2579,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r54" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#c7ff00";
+          color = "#b2ff00";
           label = "sia-r54";
         ];
         "exit_src/sia-r54" [
@@ -2403,7 +2598,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r111" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#d4ff00";
+          color = "#beff00";
           label = "sia-r111";
         ];
         "exit_src/sia-r111" [
@@ -2422,7 +2617,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r90" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#eeff00";
+          color = "#e1ff00";
           label = "sia-r90";
         ];
         "exit_src/sia-r90" [
@@ -2435,13 +2630,32 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
           style = "invis";
         ];
       }
+      subgraph "cluster_src/sia-r128" {
+        color = "#000000";
+        label = "";
+        "name_src/sia-r128" [
+          penwidth = 5;
+          shape = "rectangle";
+          color = "#d5ff00";
+          label = "sia-r128";
+        ];
+        "exit_src/sia-r128" [
+          style = "invis";
+        ];
+        "src/sia-r128/rule.ts" [
+          label = "rule.ts";
+        ];
+        "src/sia-r128/rule.ts" -> "exit_src/sia-r128" [
+          style = "invis";
+        ];
+      }
       subgraph "cluster_src/sia-r60" {
         color = "#000000";
         label = "";
         "name_src/sia-r60" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff0d00";
+          color = "#ff1800";
           label = "sia-r60";
         ];
         "exit_src/sia-r60" [
@@ -2454,13 +2668,32 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
           style = "invis";
         ];
       }
+      subgraph "cluster_src/sia-r132" {
+        color = "#000000";
+        label = "";
+        "name_src/sia-r132" [
+          penwidth = 5;
+          shape = "rectangle";
+          color = "#ff0000";
+          label = "sia-r132";
+        ];
+        "exit_src/sia-r132" [
+          style = "invis";
+        ];
+        "src/sia-r132/rule.ts" [
+          label = "rule.ts";
+        ];
+        "src/sia-r132/rule.ts" -> "exit_src/sia-r132" [
+          style = "invis";
+        ];
+      }
       subgraph "cluster_src/sia-r46" {
         color = "#000000";
         label = "";
         "name_src/sia-r46" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff0000";
+          color = "#ff0c00";
           label = "sia-r46";
         ];
         "exit_src/sia-r46" [
@@ -2479,7 +2712,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r15" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff1a00";
+          color = "#ff2400";
           label = "sia-r15";
         ];
         "exit_src/sia-r15" [
@@ -2498,7 +2731,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r45" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#a000ff";
+          color = "#be00ff";
           label = "sia-r45";
         ];
         "exit_src/sia-r45" [
@@ -2517,7 +2750,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r63" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ad00ff";
+          color = "#ca00ff";
           label = "sia-r63";
         ];
         "exit_src/sia-r63" [
@@ -2530,13 +2763,32 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
           style = "invis";
         ];
       }
+      subgraph "cluster_src/sia-r131" {
+        color = "#000000";
+        label = "";
+        "name_src/sia-r131" [
+          penwidth = 5;
+          shape = "rectangle";
+          color = "#b200ff";
+          label = "sia-r131";
+        ];
+        "exit_src/sia-r131" [
+          style = "invis";
+        ];
+        "src/sia-r131/rule.ts" [
+          label = "rule.ts";
+        ];
+        "src/sia-r131/rule.ts" -> "exit_src/sia-r131" [
+          style = "invis";
+        ];
+      }
       subgraph "cluster_src/sia-r16" {
         color = "#000000";
         label = "";
         "name_src/sia-r16" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#9300ff";
+          color = "#a600ff";
           label = "sia-r16";
         ];
         "exit_src/sia-r16" [
@@ -2555,7 +2807,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r65" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff001a";
+          color = "#ff0018";
           label = "sia-r65";
         ];
         "exit_src/sia-r65" [
@@ -2580,7 +2832,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r57" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#e100ff";
+          color = "#f900ff";
           label = "sia-r57";
         ];
         "exit_src/sia-r57" [
@@ -2599,7 +2851,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r31" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#d400ff";
+          color = "#ed00ff";
           label = "sia-r31";
         ];
         "exit_src/sia-r31" [
@@ -2618,7 +2870,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r93" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ba00ff";
+          color = "#d500ff";
           label = "sia-r93";
         ];
         "exit_src/sia-r93" [
@@ -2637,7 +2889,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r8" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#c700ff";
+          color = "#e100ff";
           label = "sia-r8";
         ];
         "exit_src/sia-r8" [
@@ -2656,7 +2908,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r94" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#fb00ff";
+          color = "#ff00ed";
           label = "sia-r94";
         ];
         "exit_src/sia-r94" [
@@ -2675,7 +2927,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-dr3" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ee00ff";
+          color = "#ff00f9";
           label = "sia-dr3";
         ];
         "exit_src/sia-dr3" [
@@ -2694,7 +2946,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r115" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff00e9";
+          color = "#ff00d5";
           label = "sia-r115";
         ];
         "exit_src/sia-r115" [
@@ -2713,7 +2965,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r50" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff00dc";
+          color = "#ff00ca";
           label = "sia-r50";
         ];
         "exit_src/sia-r50" [
@@ -2732,7 +2984,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r19" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff8f00";
+          color = "#ff9a00";
           label = "sia-r19";
         ];
         "exit_src/sia-r19" [
@@ -2751,7 +3003,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r86" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff9c00";
+          color = "#ffa600";
           label = "sia-r86";
         ];
         "exit_src/sia-r86" [
@@ -2770,7 +3022,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r20" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff8200";
+          color = "#ff8e00";
           label = "sia-r20";
         ];
         "exit_src/sia-r20" [
@@ -2789,7 +3041,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r85" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff0068";
+          color = "#ff005f";
           label = "sia-r85";
         ];
         "exit_src/sia-r85" [
@@ -2808,7 +3060,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r49" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff008f";
+          color = "#ff0082";
           label = "sia-r49";
         ];
         "exit_src/sia-r49" [
@@ -2827,7 +3079,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-dr34" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff0075";
+          color = "#ff006b";
           label = "sia-dr34";
         ];
         "exit_src/sia-dr34" [
@@ -2846,7 +3098,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r23" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff0082";
+          color = "#ff0077";
           label = "sia-r23";
         ];
         "exit_src/sia-r23" [
@@ -2865,7 +3117,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r80" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff005b";
+          color = "#ff0053";
           label = "sia-r80";
         ];
         "exit_src/sia-r80" [
@@ -2884,7 +3136,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r26" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff004e";
+          color = "#ff0047";
           label = "sia-r26";
         ];
         "exit_src/sia-r26" [
@@ -2903,7 +3155,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-dr83" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff0027";
+          color = "#ff0024";
           label = "sia-dr83";
         ];
         "exit_src/sia-dr83" [
@@ -2922,7 +3174,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r10" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff000d";
+          color = "#ff000c";
           label = "sia-r10";
         ];
         "exit_src/sia-r10" [
@@ -2941,7 +3193,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r29" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff0034";
+          color = "#ff002f";
           label = "sia-r29";
         ];
         "exit_src/sia-r29" [
@@ -2960,7 +3212,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r43" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#ff0041";
+          color = "#ff003b";
           label = "sia-r43";
         ];
         "exit_src/sia-r43" [
@@ -2979,7 +3231,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r68" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#7900ff";
+          color = "#8e00ff";
           label = "sia-r68";
         ];
         "exit_src/sia-r68" [
@@ -2998,7 +3250,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r82" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#5f00ff";
+          color = "#7700ff";
           label = "sia-r82";
         ];
         "exit_src/sia-r82" [
@@ -3017,7 +3269,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r24" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#6c00ff";
+          color = "#8200ff";
           label = "sia-r24";
         ];
         "exit_src/sia-r24" [
@@ -3036,7 +3288,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r27" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#00ffff";
+          color = "#00edff";
           label = "sia-r27";
         ];
         "exit_src/sia-r27" [
@@ -3055,7 +3307,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         "name_src/sia-r81" [
           penwidth = 5;
           shape = "rectangle";
-          color = "#00fff2";
+          color = "#00f9ff";
           label = "sia-r81";
         ];
         "exit_src/sia-r81" [
@@ -3083,6 +3335,9 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
       "exit_src/sia-r66" -> "exit_src" [
         style = "invis";
       ];
+      "exit_src/sia-r134" -> "exit_src" [
+        style = "invis";
+      ];
       "exit_src/sia-r14" -> "exit_src" [
         style = "invis";
       ];
@@ -3090,6 +3345,9 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         style = "invis";
       ];
       "exit_src/common" -> "exit_src" [
+        style = "invis";
+      ];
+      "exit_src/sia-r133" -> "exit_src" [
         style = "invis";
       ];
       "exit_src/sia-r61" -> "exit_src" [
@@ -3185,7 +3443,13 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
       "exit_src/sia-r73" -> "exit_src" [
         style = "invis";
       ];
+      "exit_src/sia-r125" -> "exit_src" [
+        style = "invis";
+      ];
       "exit_src/sia-r70" -> "exit_src" [
+        style = "invis";
+      ];
+      "exit_src/sia-r126" -> "exit_src" [
         style = "invis";
       ];
       "exit_src/sia-r5" -> "exit_src" [
@@ -3234,6 +3498,9 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         style = "invis";
       ];
       "exit_src/sia-dr6" -> "exit_src" [
+        style = "invis";
+      ];
+      "exit_src/sia-r129" -> "exit_src" [
         style = "invis";
       ];
       "exit_src/common" -> "exit_src" [
@@ -3335,6 +3602,9 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
       "exit_src/common" -> "exit_src" [
         style = "invis";
       ];
+      "exit_src/sia-r123" -> "exit_src" [
+        style = "invis";
+      ];
       "exit_src/sia-r39" -> "exit_src" [
         style = "invis";
       ];
@@ -3345,6 +3615,9 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         style = "invis";
       ];
       "exit_src/sia-r7" -> "exit_src" [
+        style = "invis";
+      ];
+      "exit_src/sia-r136" -> "exit_src" [
         style = "invis";
       ];
       "exit_src/sia-r28" -> "exit_src" [
@@ -3386,6 +3659,9 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
       "exit_src/sia-r62" -> "exit_src" [
         style = "invis";
       ];
+      "exit_src/sia-r130" -> "exit_src" [
+        style = "invis";
+      ];
       "exit_src/sia-r17" -> "exit_src" [
         style = "invis";
       ];
@@ -3425,7 +3701,13 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
       "exit_src/sia-r90" -> "exit_src" [
         style = "invis";
       ];
+      "exit_src/sia-r128" -> "exit_src" [
+        style = "invis";
+      ];
       "exit_src/sia-r60" -> "exit_src" [
+        style = "invis";
+      ];
+      "exit_src/sia-r132" -> "exit_src" [
         style = "invis";
       ];
       "exit_src/sia-r46" -> "exit_src" [
@@ -3444,6 +3726,9 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         style = "invis";
       ];
       "exit_src/sia-r63" -> "exit_src" [
+        style = "invis";
+      ];
+      "exit_src/sia-r131" -> "exit_src" [
         style = "invis";
       ];
       "exit_src/sia-r16" -> "exit_src" [
@@ -3492,6 +3777,9 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
         style = "invis";
       ];
       "exit_src/sia-r20" -> "exit_src" [
+        style = "invis";
+      ];
+      "exit_src/common" -> "exit_src" [
         style = "invis";
       ];
       "src/experimental.ts" -> "exit_src" [
@@ -4065,58 +4353,94 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
     "exit_src" -> "exit_src" [
       style = "invis";
     ];
+    "exit_src" -> "exit_src" [
+      style = "invis";
+    ];
+    "exit_src" -> "exit_src" [
+      style = "invis";
+    ];
+    "exit_src" -> "exit_src" [
+      style = "invis";
+    ];
+    "exit_src" -> "exit_src" [
+      style = "invis";
+    ];
+    "exit_src" -> "exit_src" [
+      style = "invis";
+    ];
+    "exit_src" -> "exit_src" [
+      style = "invis";
+    ];
+    "exit_src" -> "exit_src" [
+      style = "invis";
+    ];
+    "exit_src" -> "exit_src" [
+      style = "invis";
+    ];
+    "exit_src" -> "exit_src" [
+      style = "invis";
+    ];
+    "exit_src" -> "exit_src" [
+      style = "invis";
+    ];
+    "exit_src" -> "exit_src" [
+      style = "invis";
+    ];
+    "exit_src" -> "exit_src" [
+      style = "invis";
+    ];
   }
   "exit_src/sia-r13" -> "name_src/common" [
     style = "solid";
-    color = "#00f2ff";
+    color = "#00e1ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r13";
   ];
   "exit_src/sia-r13" -> "name_src/tags" [
     style = "solid";
-    color = "#00f2ff";
+    color = "#00e1ff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r13";
   ];
   "exit_src/sia-r109" -> "name_src/common" [
     style = "solid";
-    color = "#00d8ff";
+    color = "#00beff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r109";
   ];
   "exit_src/sia-r109" -> "name_src/common" [
     style = "invis";
-    color = "#00d8ff";
+    color = "#00beff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r109";
   ];
   "exit_src/sia-r109" -> "name_src/common" [
     style = "invis";
-    color = "#00d8ff";
+    color = "#00beff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r109";
   ];
   "exit_src/sia-r109" -> "name_src/tags" [
     style = "solid";
-    color = "#00d8ff";
+    color = "#00beff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r109";
   ];
   "exit_src/sia-r40" -> "name_src/common" [
     style = "solid";
-    color = "#00cbff";
+    color = "#00b2ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r40";
   ];
   "exit_src/sia-r40" -> "name_src/requirements" [
     style = "solid";
-    color = "#00cbff";
+    color = "#00b2ff";
     lhead = "cluster_src/requirements";
     ltail = "cluster_src/sia-r40";
   ];
   "exit_src/sia-r40" -> "name_src/tags" [
     style = "solid";
-    color = "#00cbff";
+    color = "#00b2ff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r40";
   ];
@@ -4136,193 +4460,223 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
   ];
   "exit_src/sia-r66" -> "name_src/common" [
     style = "dotted";
-    color = "#00beff";
+    color = "#00a6ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r66";
   ];
   "exit_src/sia-r66" -> "name_src/common" [
     style = "invis";
-    color = "#00beff";
+    color = "#00a6ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r66";
   ];
   "exit_src/sia-r66" -> "name_src/common" [
     style = "invis";
-    color = "#00beff";
+    color = "#00a6ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r66";
   ];
   "exit_src/sia-r66" -> "name_src/common" [
     style = "invis";
-    color = "#00beff";
+    color = "#00a6ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r66";
   ];
   "exit_src/sia-r66" -> "name_src/tags" [
     style = "solid";
-    color = "#00beff";
+    color = "#00a6ff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r66";
   ];
+  "exit_src/sia-r134" -> "name_src/common" [
+    style = "solid";
+    color = "#00caff";
+    lhead = "cluster_src/common";
+    ltail = "cluster_src/sia-r134";
+  ];
+  "exit_src/sia-r134" -> "name_src/tags" [
+    style = "solid";
+    color = "#00caff";
+    lhead = "cluster_src/tags";
+    ltail = "cluster_src/sia-r134";
+  ];
   "exit_src/sia-r14" -> "name_src/common" [
     style = "solid";
-    color = "#00b1ff";
+    color = "#009aff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r14";
   ];
   "exit_src/sia-r14" -> "name_src/tags" [
     style = "solid";
-    color = "#00b1ff";
+    color = "#009aff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r14";
   ];
   "exit_src/sia-r47" -> "name_src/common" [
     style = "solid";
-    color = "#00a4ff";
+    color = "#0082ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r47";
   ];
   "exit_src/sia-r47" -> "name_src/tags" [
     style = "solid";
-    color = "#00a4ff";
+    color = "#0082ff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r47";
   ];
+  "exit_src/sia-r133" -> "name_src/common" [
+    style = "solid";
+    color = "#008eff";
+    lhead = "cluster_src/common";
+    ltail = "cluster_src/sia-r133";
+  ];
+  "exit_src/sia-r133" -> "name_src/common" [
+    style = "invis";
+    color = "#008eff";
+    lhead = "cluster_src/common";
+    ltail = "cluster_src/sia-r133";
+  ];
+  "exit_src/sia-r133" -> "name_src/tags" [
+    style = "solid";
+    color = "#008eff";
+    lhead = "cluster_src/tags";
+    ltail = "cluster_src/sia-r133";
+  ];
   "exit_src/sia-r61" -> "name_src/common" [
     style = "solid";
-    color = "#008aff";
+    color = "#006bff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r61";
   ];
   "exit_src/sia-r61" -> "name_src/common" [
     style = "invis";
-    color = "#008aff";
+    color = "#006bff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r61";
   ];
   "exit_src/sia-r61" -> "name_src/requirements" [
     style = "solid";
-    color = "#008aff";
+    color = "#006bff";
     lhead = "cluster_src/requirements";
     ltail = "cluster_src/sia-r61";
   ];
   "exit_src/sia-r61" -> "name_src/tags" [
     style = "solid";
-    color = "#008aff";
+    color = "#006bff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r61";
   ];
   "exit_src/sia-r77" -> "name_src/common" [
     style = "solid";
-    color = "#ff00b6";
+    color = "#ff00a6";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r77";
   ];
   "exit_src/sia-r77" -> "name_src/tags" [
     style = "solid";
-    color = "#ff00b6";
+    color = "#ff00a6";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r77";
   ];
   "exit_src/sia-r118" -> "name_src/common" [
     style = "solid";
-    color = "#ff00a9";
+    color = "#ff009a";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r118";
   ];
   "exit_src/sia-r118" -> "name_src/tags" [
     style = "solid";
-    color = "#ff00a9";
+    color = "#ff009a";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r118";
   ];
   "exit_src/sia-r121" -> "name_src/common" [
     style = "solid";
-    color = "#ff00cf";
+    color = "#ff00be";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r121";
   ];
   "exit_src/sia-r121" -> "name_src/common" [
     style = "invis";
-    color = "#ff00cf";
+    color = "#ff00be";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r121";
   ];
   "exit_src/sia-r121" -> "name_src/tags" [
     style = "solid";
-    color = "#ff00cf";
+    color = "#ff00be";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r121";
   ];
   "exit_src/sia-r2" -> "name_src/common" [
     style = "solid";
-    color = "#ff00c2";
+    color = "#ff00b2";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r2";
   ];
   "exit_src/sia-r2" -> "name_src/tags" [
     style = "solid";
-    color = "#ff00c2";
+    color = "#ff00b2";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r2";
   ];
   "exit_src/sia-r122" -> "name_src/common" [
     style = "solid";
-    color = "#0023ff";
+    color = "#0000ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r122";
   ];
   "exit_src/sia-r122" -> "name_src/requirements" [
     style = "solid";
-    color = "#0023ff";
+    color = "#0000ff";
     lhead = "cluster_src/requirements";
     ltail = "cluster_src/sia-r122";
   ];
   "exit_src/sia-r122" -> "name_src/tags" [
     style = "solid";
-    color = "#0023ff";
+    color = "#0000ff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r122";
   ];
   "exit_src/sia-r38" -> "name_src/common" [
     style = "solid";
-    color = "#0009ff";
+    color = "#1800ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r38";
   ];
   "exit_src/sia-r38" -> "name_src/common" [
     style = "invis";
-    color = "#0009ff";
+    color = "#1800ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r38";
   ];
   "exit_src/sia-r38" -> "name_src/common" [
     style = "invis";
-    color = "#0009ff";
+    color = "#1800ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r38";
   ];
   "exit_src/sia-r38" -> "name_src/sia-r24" [
     style = "solid";
-    color = "#0009ff";
+    color = "#1800ff";
     lhead = "cluster_src/sia-r24";
     ltail = "cluster_src/sia-r38";
   ];
   "exit_src/sia-r38" -> "name_src/sia-r25" [
     style = "solid";
-    color = "#0009ff";
+    color = "#1800ff";
     lhead = "cluster_src/sia-r25";
     ltail = "cluster_src/sia-r38";
   ];
   "exit_src/sia-r38" -> "name_src/sia-r31" [
     style = "solid";
-    color = "#0009ff";
+    color = "#1800ff";
     lhead = "cluster_src/sia-r31";
     ltail = "cluster_src/sia-r38";
   ];
   "exit_src/sia-r38" -> "name_src/tags" [
     style = "solid";
-    color = "#0009ff";
+    color = "#1800ff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r38";
   ];
@@ -4349,542 +4703,542 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
   ];
   "exit_src/sia-r74" -> "name_src/common" [
     style = "solid";
-    color = "#003dff";
+    color = "#0018ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r74";
   ];
   "exit_src/sia-r74" -> "name_src/tags" [
     style = "solid";
-    color = "#003dff";
+    color = "#0018ff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r74";
   ];
   "exit_src/sia-r1" -> "name_src/common" [
     style = "solid";
-    color = "#0016ff";
+    color = "#0c00ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r1";
   ];
   "exit_src/sia-r1" -> "name_src/common" [
     style = "invis";
-    color = "#0016ff";
+    color = "#0c00ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r1";
   ];
   "exit_src/sia-r1" -> "name_src/tags" [
     style = "solid";
-    color = "#0016ff";
+    color = "#0c00ff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r1";
   ];
   "exit_src/common/expectation" -> "name_src/common/act" [
     style = "solid";
-    color = "#fbff00";
+    color = "#f9ff00";
     lhead = "cluster_src/common/act";
     ltail = "cluster_src/common/expectation";
   ];
   "exit_src/common/expectation" -> "name_src/common/diagnostic" [
     style = "solid";
-    color = "#fbff00";
+    color = "#f9ff00";
     lhead = "cluster_src/common/diagnostic";
     ltail = "cluster_src/common/expectation";
   ];
   "exit_src/sia-r4" -> "name_src/common" [
     style = "solid";
-    color = "#1100ff";
+    color = "#2f00ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r4";
   ];
   "exit_src/sia-r4" -> "name_src/tags" [
     style = "solid";
-    color = "#1100ff";
+    color = "#2f00ff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r4";
   ];
   "exit_src/common/applicability" -> "name_src/common/act" [
     style = "solid";
-    color = "#ff009c";
+    color = "#ff008e";
     lhead = "cluster_src/common/act";
     ltail = "cluster_src/common/applicability";
   ];
   "src/rules.ts" -> "name_src/sia-r1" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r1";
   ];
   "src/rules.ts" -> "name_src/sia-r10" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r10";
   ];
   "src/rules.ts" -> "name_src/sia-r11" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r11";
   ];
   "src/rules.ts" -> "name_src/sia-r110" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r110";
   ];
   "src/rules.ts" -> "name_src/sia-r111" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r111";
   ];
   "src/rules.ts" -> "name_src/sia-r113" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r113";
   ];
   "src/rules.ts" -> "name_src/sia-r116" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r116";
   ];
   "src/rules.ts" -> "name_src/sia-r12" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r12";
   ];
   "src/rules.ts" -> "name_src/sia-r13" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r13";
   ];
   "src/rules.ts" -> "name_src/sia-r14" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r14";
   ];
   "src/rules.ts" -> "name_src/sia-r15" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r15";
   ];
   "src/rules.ts" -> "name_src/sia-r16" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r16";
   ];
   "src/rules.ts" -> "name_src/sia-r17" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r17";
   ];
   "src/rules.ts" -> "name_src/sia-r18" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r18";
   ];
   "src/rules.ts" -> "name_src/sia-r19" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r19";
   ];
   "src/rules.ts" -> "name_src/sia-r2" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r2";
   ];
   "src/rules.ts" -> "name_src/sia-r20" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r20";
   ];
   "src/rules.ts" -> "name_src/sia-r21" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r21";
   ];
   "src/rules.ts" -> "name_src/sia-r22" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r22";
   ];
   "src/rules.ts" -> "name_src/sia-r23" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r23";
   ];
   "src/rules.ts" -> "name_src/sia-r24" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r24";
   ];
   "src/rules.ts" -> "name_src/sia-r25" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r25";
   ];
   "src/rules.ts" -> "name_src/sia-r26" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r26";
   ];
   "src/rules.ts" -> "name_src/sia-r27" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r27";
   ];
   "src/rules.ts" -> "name_src/sia-r28" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r28";
   ];
   "src/rules.ts" -> "name_src/sia-r29" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r29";
   ];
   "src/rules.ts" -> "name_src/sia-r30" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r30";
   ];
   "src/rules.ts" -> "name_src/sia-r31" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r31";
   ];
   "src/rules.ts" -> "name_src/sia-r32" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r32";
   ];
   "src/rules.ts" -> "name_src/sia-r33" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r33";
   ];
   "src/rules.ts" -> "name_src/sia-r35" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r35";
   ];
   "src/rules.ts" -> "name_src/sia-r37" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r37";
   ];
   "src/rules.ts" -> "name_src/sia-r38" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r38";
   ];
   "src/rules.ts" -> "name_src/sia-r39" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r39";
   ];
   "src/rules.ts" -> "name_src/sia-r4" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r4";
   ];
   "src/rules.ts" -> "name_src/sia-r40" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r40";
   ];
   "src/rules.ts" -> "name_src/sia-r41" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r41";
   ];
   "src/rules.ts" -> "name_src/sia-r42" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r42";
   ];
   "src/rules.ts" -> "name_src/sia-r43" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r43";
   ];
   "src/rules.ts" -> "name_src/sia-r44" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r44";
   ];
   "src/rules.ts" -> "name_src/sia-r45" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r45";
   ];
   "src/rules.ts" -> "name_src/sia-r46" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r46";
   ];
   "src/rules.ts" -> "name_src/sia-r47" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r47";
   ];
   "src/rules.ts" -> "name_src/sia-r48" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r48";
   ];
   "src/rules.ts" -> "name_src/sia-r49" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r49";
   ];
   "src/rules.ts" -> "name_src/sia-r5" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r5";
   ];
   "src/rules.ts" -> "name_src/sia-r50" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r50";
   ];
   "src/rules.ts" -> "name_src/sia-r53" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r53";
   ];
   "src/rules.ts" -> "name_src/sia-r54" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r54";
   ];
   "src/rules.ts" -> "name_src/sia-r55" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r55";
   ];
   "src/rules.ts" -> "name_src/sia-r56" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r56";
   ];
   "src/rules.ts" -> "name_src/sia-r57" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r57";
   ];
   "src/rules.ts" -> "name_src/sia-r59" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r59";
   ];
   "src/rules.ts" -> "name_src/sia-r60" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r60";
   ];
   "src/rules.ts" -> "name_src/sia-r61" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r61";
   ];
   "src/rules.ts" -> "name_src/sia-r62" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r62";
   ];
   "src/rules.ts" -> "name_src/sia-r63" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r63";
   ];
   "src/rules.ts" -> "name_src/sia-r64" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r64";
   ];
   "src/rules.ts" -> "name_src/sia-r65" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r65";
   ];
   "src/rules.ts" -> "name_src/sia-r66" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r66";
   ];
   "src/rules.ts" -> "name_src/sia-r67" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r67";
   ];
   "src/rules.ts" -> "name_src/sia-r68" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r68";
   ];
   "src/rules.ts" -> "name_src/sia-r69" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r69";
   ];
   "src/rules.ts" -> "name_src/sia-r7" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r7";
   ];
   "src/rules.ts" -> "name_src/sia-r70" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r70";
   ];
   "src/rules.ts" -> "name_src/sia-r71" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r71";
   ];
   "src/rules.ts" -> "name_src/sia-r72" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r72";
   ];
   "src/rules.ts" -> "name_src/sia-r73" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r73";
   ];
   "src/rules.ts" -> "name_src/sia-r74" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r74";
   ];
   "src/rules.ts" -> "name_src/sia-r75" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r75";
   ];
   "src/rules.ts" -> "name_src/sia-r76" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r76";
   ];
   "src/rules.ts" -> "name_src/sia-r77" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r77";
   ];
   "src/rules.ts" -> "name_src/sia-r78" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r78";
   ];
   "src/rules.ts" -> "name_src/sia-r79" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r79";
   ];
   "src/rules.ts" -> "name_src/sia-r8" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r8";
   ];
   "src/rules.ts" -> "name_src/sia-r80" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r80";
   ];
   "src/rules.ts" -> "name_src/sia-r81" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r81";
   ];
   "src/rules.ts" -> "name_src/sia-r84" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r84";
   ];
   "src/rules.ts" -> "name_src/sia-r85" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r85";
   ];
   "src/rules.ts" -> "name_src/sia-r86" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r86";
   ];
   "src/rules.ts" -> "name_src/sia-r87" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r87";
   ];
   "src/rules.ts" -> "name_src/sia-r9" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r9";
   ];
   "src/rules.ts" -> "name_src/sia-r90" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r90";
   ];
   "src/rules.ts" -> "name_src/sia-r91" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r91";
   ];
   "src/rules.ts" -> "name_src/sia-r92" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r92";
   ];
   "src/rules.ts" -> "name_src/sia-r93" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r93";
   ];
   "src/rules.ts" -> "name_src/sia-r94" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r94";
   ];
   "src/rules.ts" -> "name_src/sia-r95" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r95";
   ];
   "src/rules.ts" -> "name_src/sia-r96" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r96";
   ];
   "exit_src/common/expectation" -> "name_src/common/act" [
     style = "invis";
-    color = "#fbff00";
+    color = "#f9ff00";
     lhead = "cluster_src/common/act";
     ltail = "cluster_src/common/expectation";
   ];
   "exit_src/common/expectation" -> "name_src/common/act" [
     style = "invis";
-    color = "#fbff00";
+    color = "#f9ff00";
     lhead = "cluster_src/common/act";
     ltail = "cluster_src/common/expectation";
   ];
   "exit_src/common/expectation" -> "name_src/common/act" [
     style = "invis";
-    color = "#fbff00";
+    color = "#f9ff00";
     lhead = "cluster_src/common/act";
     ltail = "cluster_src/common/expectation";
   ];
   "exit_src/common/expectation" -> "name_src/common/diagnostic" [
     style = "invis";
-    color = "#fbff00";
+    color = "#f9ff00";
     lhead = "cluster_src/common/diagnostic";
     ltail = "cluster_src/common/expectation";
   ];
   "exit_src/common/expectation" -> "name_src/common/dom" [
     style = "solid";
-    color = "#fbff00";
+    color = "#f9ff00";
     lhead = "cluster_src/common/dom";
     ltail = "cluster_src/common/expectation";
   ];
   "exit_src/common/expectation" -> "name_src/common/outcome" [
     style = "solid";
-    color = "#fbff00";
+    color = "#f9ff00";
     lhead = "cluster_src/common/outcome";
     ltail = "cluster_src/common/expectation";
   ];
@@ -4893,120 +5247,120 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
   ];
   "exit_src/common/expectation" -> "src/common/predicate.ts" [
     style = "solid";
-    color = "#fbff00";
+    color = "#f9ff00";
     ltail = "cluster_src/common/expectation";
   ];
   "exit_src/sia-r71" -> "name_src/common" [
     style = "solid";
-    color = "#0400ff";
+    color = "#2400ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r71";
   ];
   "exit_src/sia-r71" -> "name_src/tags" [
     style = "solid";
-    color = "#0400ff";
+    color = "#2400ff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r71";
   ];
   "exit_src/sia-dr36" -> "name_src/common" [
     style = "dotted";
-    color = "#3800ff";
+    color = "#5300ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-dr36";
   ];
   "exit_src/sia-dr36" -> "name_src/common" [
     style = "invis";
-    color = "#3800ff";
+    color = "#5300ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-dr36";
   ];
   "exit_src/sia-dr36" -> "name_src/common" [
     style = "invis";
-    color = "#3800ff";
+    color = "#5300ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-dr36";
   ];
   "exit_src/sia-dr36" -> "name_src/tags" [
     style = "solid";
-    color = "#3800ff";
+    color = "#5300ff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-dr36";
   ];
   "exit_src/sia-r21" -> "name_src/common" [
     style = "solid";
-    color = "#2b00ff";
+    color = "#4700ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r21";
   ];
   "exit_src/sia-r21" -> "name_src/common" [
     style = "invis";
-    color = "#2b00ff";
+    color = "#4700ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r21";
   ];
   "exit_src/sia-r21" -> "name_src/requirements" [
     style = "solid";
-    color = "#2b00ff";
+    color = "#4700ff";
     lhead = "cluster_src/requirements";
     ltail = "cluster_src/sia-r21";
   ];
   "exit_src/sia-r21" -> "name_src/tags" [
     style = "solid";
-    color = "#2b00ff";
+    color = "#4700ff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r21";
   ];
   "exit_src/sia-r18" -> "name_src/common" [
     style = "solid";
-    color = "#4500ff";
+    color = "#5f00ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r18";
   ];
   "exit_src/sia-r18" -> "name_src/requirements" [
     style = "solid";
-    color = "#4500ff";
+    color = "#5f00ff";
     lhead = "cluster_src/requirements";
     ltail = "cluster_src/sia-r18";
   ];
   "exit_src/sia-r18" -> "name_src/tags" [
     style = "solid";
-    color = "#4500ff";
+    color = "#5f00ff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r18";
   ];
   "exit_src/sia-r87" -> "name_src/common" [
     style = "solid";
-    color = "#1e00ff";
+    color = "#3b00ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r87";
   ];
   "exit_src/sia-r87" -> "name_src/common" [
     style = "invis";
-    color = "#1e00ff";
+    color = "#3b00ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r87";
   ];
   "exit_src/sia-r87" -> "name_src/common" [
     style = "invis";
-    color = "#1e00ff";
+    color = "#3b00ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r87";
   ];
   "exit_src/sia-r87" -> "name_src/common" [
     style = "invis";
-    color = "#1e00ff";
+    color = "#3b00ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r87";
   ];
   "exit_src/sia-r87" -> "name_src/requirements" [
     style = "solid";
-    color = "#1e00ff";
+    color = "#3b00ff";
     lhead = "cluster_src/requirements";
     ltail = "cluster_src/sia-r87";
   ];
   "exit_src/sia-r87" -> "name_src/tags" [
     style = "solid";
-    color = "#1e00ff";
+    color = "#3b00ff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r87";
   ];
@@ -5019,145 +5373,175 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
   ];
   "exit_src/sia-r59" -> "name_src/common" [
     style = "solid";
-    color = "#00ffe5";
+    color = "#00ffed";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r59";
   ];
   "exit_src/sia-r59" -> "name_src/common" [
     style = "invis";
-    color = "#00ffe5";
+    color = "#00ffed";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r59";
   ];
   "exit_src/sia-r59" -> "name_src/requirements" [
     style = "solid";
-    color = "#00ffe5";
+    color = "#00ffed";
     lhead = "cluster_src/requirements";
     ltail = "cluster_src/sia-r59";
   ];
   "exit_src/sia-r59" -> "name_src/tags" [
     style = "solid";
-    color = "#00ffe5";
+    color = "#00ffed";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r59";
   ];
   "exit_src/sia-r73" -> "name_src/tags" [
     style = "solid";
-    color = "#00ffd8";
+    color = "#00ffe1";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r73";
   ];
+  "exit_src/sia-r125" -> "name_src/common" [
+    style = "solid";
+    color = "#00fff9";
+    lhead = "cluster_src/common";
+    ltail = "cluster_src/sia-r125";
+  ];
+  "exit_src/sia-r125" -> "name_src/common" [
+    style = "invis";
+    color = "#00fff9";
+    lhead = "cluster_src/common";
+    ltail = "cluster_src/sia-r125";
+  ];
+  "exit_src/sia-r125" -> "name_src/requirements" [
+    style = "solid";
+    color = "#00fff9";
+    lhead = "cluster_src/requirements";
+    ltail = "cluster_src/sia-r125";
+  ];
+  "exit_src/sia-r125" -> "name_src/tags" [
+    style = "solid";
+    color = "#00fff9";
+    lhead = "cluster_src/tags";
+    ltail = "cluster_src/sia-r125";
+  ];
   "exit_src/sia-r70" -> "name_src/common" [
     style = "solid";
-    color = "#6cff00";
+    color = "#53ff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r70";
   ];
   "exit_src/sia-r70" -> "name_src/common" [
     style = "invis";
-    color = "#6cff00";
+    color = "#53ff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r70";
   ];
   "exit_src/sia-r70" -> "name_src/common" [
     style = "invis";
-    color = "#6cff00";
+    color = "#53ff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r70";
   ];
   "exit_src/sia-r70" -> "name_src/requirements" [
     style = "solid";
-    color = "#6cff00";
+    color = "#53ff00";
     lhead = "cluster_src/requirements";
     ltail = "cluster_src/sia-r70";
   ];
   "exit_src/sia-r70" -> "name_src/tags" [
     style = "solid";
-    color = "#6cff00";
+    color = "#53ff00";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r70";
   ];
+  "exit_src/sia-r126" -> "name_src/tags" [
+    style = "solid";
+    color = "#77ff00";
+    lhead = "cluster_src/tags";
+    ltail = "cluster_src/sia-r126";
+  ];
   "exit_src/sia-r5" -> "name_src/common" [
     style = "solid";
-    color = "#86ff00";
+    color = "#6bff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r5";
   ];
   "exit_src/sia-r5" -> "name_src/tags" [
     style = "solid";
-    color = "#86ff00";
+    color = "#6bff00";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r5";
   ];
   "exit_src/common/expectation" -> "name_src/common/act" [
     style = "invis";
-    color = "#fbff00";
+    color = "#f9ff00";
     lhead = "cluster_src/common/act";
     ltail = "cluster_src/common/expectation";
   ];
   "exit_src/common/expectation" -> "name_src/common/act" [
     style = "invis";
-    color = "#fbff00";
+    color = "#f9ff00";
     lhead = "cluster_src/common/act";
     ltail = "cluster_src/common/expectation";
   ];
   "exit_src/sia-r48" -> "name_src/common" [
     style = "solid";
-    color = "#45ff00";
+    color = "#2fff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r48";
   ];
   "exit_src/sia-r48" -> "name_src/common" [
     style = "invis";
-    color = "#45ff00";
+    color = "#2fff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r48";
   ];
   "exit_src/sia-r48" -> "name_src/tags" [
     style = "solid";
-    color = "#45ff00";
+    color = "#2fff00";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r48";
   ];
   "exit_src/sia-r101" -> "name_src/common" [
     style = "solid";
-    color = "#52ff00";
+    color = "#3bff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r101";
   ];
   "exit_src/sia-r101" -> "name_src/common" [
     style = "invis";
-    color = "#52ff00";
+    color = "#3bff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r101";
   ];
   "exit_src/sia-r101" -> "name_src/common" [
     style = "invis";
-    color = "#52ff00";
+    color = "#3bff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r101";
   ];
   "exit_src/sia-r101" -> "name_src/tags" [
     style = "solid";
-    color = "#52ff00";
+    color = "#3bff00";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r101";
   ];
   "exit_src/sia-r84" -> "name_src/common" [
     style = "solid";
-    color = "#5fff00";
+    color = "#47ff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r84";
   ];
   "exit_src/sia-r84" -> "name_src/tags" [
     style = "solid";
-    color = "#5fff00";
+    color = "#47ff00";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r84";
   ];
   "exit_src/sia-r62" -> "name_src/common" [
     style = "dotted";
-    color = "#ffdc00";
+    color = "#ffe100";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r62";
   ];
@@ -5170,385 +5554,397 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
   ];
   "exit_src/sia-r22" -> "name_src/common" [
     style = "solid";
-    color = "#38ff00";
+    color = "#24ff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r22";
   ];
   "exit_src/sia-r22" -> "name_src/common" [
     style = "invis";
-    color = "#38ff00";
+    color = "#24ff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r22";
   ];
   "exit_src/sia-r22" -> "name_src/common" [
     style = "invis";
-    color = "#38ff00";
+    color = "#24ff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r22";
   ];
   "exit_src/sia-r22" -> "name_src/tags" [
     style = "solid";
-    color = "#38ff00";
+    color = "#24ff00";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r22";
   ];
   "exit_src/sia-r69" -> "name_src/common" [
     style = "dotted";
-    color = "#1eff00";
+    color = "#0cff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r69";
   ];
   "exit_src/sia-r69" -> "name_src/common" [
     style = "invis";
-    color = "#1eff00";
+    color = "#0cff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r69";
   ];
   "exit_src/sia-r69" -> "name_src/common" [
     style = "invis";
-    color = "#1eff00";
+    color = "#0cff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r69";
   ];
   "exit_src/sia-r69" -> "name_src/common" [
     style = "invis";
-    color = "#1eff00";
+    color = "#0cff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r69";
   ];
   "exit_src/sia-r69" -> "name_src/tags" [
     style = "solid";
-    color = "#1eff00";
+    color = "#0cff00";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r69";
   ];
   "exit_src/sia-r25" -> "name_src/common" [
     style = "solid";
-    color = "#11ff00";
+    color = "#00ff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r25";
   ];
   "exit_src/sia-r25" -> "name_src/common" [
     style = "invis";
-    color = "#11ff00";
+    color = "#00ff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r25";
   ];
   "exit_src/sia-r25" -> "name_src/common" [
     style = "invis";
-    color = "#11ff00";
+    color = "#00ff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r25";
   ];
   "exit_src/sia-r25" -> "name_src/tags" [
     style = "solid";
-    color = "#11ff00";
+    color = "#00ff00";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r25";
   ];
   "exit_src/sia-r33" -> "name_src/common" [
     style = "dotted";
-    color = "#0049ff";
+    color = "#0024ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r33";
   ];
   "exit_src/sia-r33" -> "name_src/common" [
     style = "invis";
-    color = "#0049ff";
+    color = "#0024ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r33";
   ];
   "exit_src/sia-r33" -> "name_src/common" [
     style = "invis";
-    color = "#0049ff";
+    color = "#0024ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r33";
   ];
   "exit_src/sia-r33" -> "name_src/tags" [
     style = "solid";
-    color = "#0049ff";
+    color = "#0024ff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r33";
   ];
   "exit_src/sia-r91" -> "name_src/common" [
     style = "solid";
-    color = "#0056ff";
+    color = "#003bff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r91";
   ];
   "exit_src/sia-r91" -> "name_src/common" [
     style = "invis";
-    color = "#0056ff";
+    color = "#003bff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r91";
   ];
   "exit_src/sia-r91" -> "name_src/tags" [
     style = "solid";
-    color = "#0056ff";
+    color = "#003bff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r91";
   ];
   "exit_src/sia-r55" -> "name_src/common" [
     style = "solid";
-    color = "#0070ff";
+    color = "#0053ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r55";
   ];
   "exit_src/sia-r55" -> "name_src/common" [
     style = "invis";
-    color = "#0070ff";
+    color = "#0053ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r55";
   ];
   "exit_src/sia-r55" -> "name_src/common" [
     style = "invis";
-    color = "#0070ff";
+    color = "#0053ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r55";
   ];
   "exit_src/sia-r55" -> "name_src/common" [
     style = "invis";
-    color = "#0070ff";
+    color = "#0053ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r55";
   ];
   "exit_src/sia-r55" -> "name_src/requirements" [
     style = "solid";
-    color = "#0070ff";
+    color = "#0053ff";
     lhead = "cluster_src/requirements";
     ltail = "cluster_src/sia-r55";
   ];
   "exit_src/sia-r55" -> "name_src/tags" [
     style = "solid";
-    color = "#0070ff";
+    color = "#0053ff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r55";
   ];
   "exit_src/sia-r110" -> "name_src/common" [
     style = "solid";
-    color = "#007dff";
+    color = "#005fff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r110";
   ];
   "exit_src/sia-r110" -> "name_src/common" [
     style = "invis";
-    color = "#007dff";
+    color = "#005fff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r110";
   ];
   "exit_src/sia-r110" -> "name_src/tags" [
     style = "solid";
-    color = "#007dff";
+    color = "#005fff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r110";
   ];
   "exit_src/sia-dr6" -> "name_src/common" [
     style = "solid";
-    color = "#0063ff";
+    color = "#0047ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-dr6";
   ];
   "exit_src/sia-dr6" -> "name_src/tags" [
     style = "solid";
-    color = "#0063ff";
+    color = "#0047ff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-dr6";
   ];
+  "exit_src/sia-r129" -> "name_src/common" [
+    style = "solid";
+    color = "#002fff";
+    lhead = "cluster_src/common";
+    ltail = "cluster_src/sia-r129";
+  ];
+  "exit_src/sia-r129" -> "name_src/tags" [
+    style = "solid";
+    color = "#002fff";
+    lhead = "cluster_src/tags";
+    ltail = "cluster_src/sia-r129";
+  ];
   "exit_src/sia-r9" -> "name_src/common" [
     style = "solid";
-    color = "#00ff70";
+    color = "#00ff82";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r9";
   ];
   "exit_src/sia-r9" -> "name_src/common" [
     style = "invis";
-    color = "#00ff70";
+    color = "#00ff82";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r9";
   ];
   "exit_src/sia-r9" -> "name_src/common" [
     style = "invis";
-    color = "#00ff70";
+    color = "#00ff82";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r9";
   ];
   "exit_src/sia-r9" -> "name_src/tags" [
     style = "solid";
-    color = "#00ff70";
+    color = "#00ff82";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r9";
   ];
   "exit_src/sia-r92" -> "name_src/common" [
     style = "solid";
-    color = "#00ff63";
+    color = "#00ff77";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r92";
   ];
   "exit_src/sia-r92" -> "name_src/common" [
     style = "invis";
-    color = "#00ff63";
+    color = "#00ff77";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r92";
   ];
   "exit_src/sia-r92" -> "name_src/tags" [
     style = "solid";
-    color = "#00ff63";
+    color = "#00ff77";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r92";
   ];
   "exit_src/sia-er8" -> "name_src/common" [
     style = "solid";
-    color = "#00ff3d";
+    color = "#00ff53";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-er8";
   ];
   "exit_src/sia-er8" -> "name_src/common" [
     style = "invis";
-    color = "#00ff3d";
+    color = "#00ff53";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-er8";
   ];
   "exit_src/sia-er8" -> "name_src/tags" [
     style = "solid";
-    color = "#00ff3d";
+    color = "#00ff53";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-er8";
   ];
   "exit_src/sia-r56" -> "name_src/common" [
     style = "solid";
-    color = "#00ff56";
+    color = "#00ff6b";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r56";
   ];
   "exit_src/sia-r56" -> "name_src/common" [
     style = "invis";
-    color = "#00ff56";
+    color = "#00ff6b";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r56";
   ];
   "exit_src/sia-r56" -> "name_src/requirements" [
     style = "solid";
-    color = "#00ff56";
+    color = "#00ff6b";
     lhead = "cluster_src/requirements";
     ltail = "cluster_src/sia-r56";
   ];
   "exit_src/sia-r56" -> "name_src/tags" [
     style = "solid";
-    color = "#00ff56";
+    color = "#00ff6b";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r56";
   ];
   "exit_src/sia-r30" -> "name_src/common" [
     style = "solid";
-    color = "#00ff30";
+    color = "#00ff47";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r30";
   ];
   "exit_src/sia-r30" -> "name_src/common" [
     style = "invis";
-    color = "#00ff30";
+    color = "#00ff47";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r30";
   ];
   "exit_src/sia-r30" -> "name_src/common" [
     style = "invis";
-    color = "#00ff30";
+    color = "#00ff47";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r30";
   ];
   "exit_src/sia-r30" -> "name_src/sia-r23" [
     style = "solid";
-    color = "#00ff30";
+    color = "#00ff47";
     lhead = "cluster_src/sia-r23";
     ltail = "cluster_src/sia-r30";
   ];
   "exit_src/sia-r30" -> "name_src/sia-r29" [
     style = "solid";
-    color = "#00ff30";
+    color = "#00ff47";
     lhead = "cluster_src/sia-r29";
     ltail = "cluster_src/sia-r30";
   ];
   "exit_src/sia-r30" -> "name_src/tags" [
     style = "solid";
-    color = "#00ff30";
+    color = "#00ff47";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r30";
   ];
   "exit_src/sia-r113" -> "name_src/common" [
     style = "solid";
-    color = "#00ff49";
+    color = "#00ff5f";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r113";
   ];
   "exit_src/sia-r113" -> "name_src/common" [
     style = "invis";
-    color = "#00ff49";
+    color = "#00ff5f";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r113";
   ];
   "exit_src/sia-r113" -> "name_src/common" [
     style = "invis";
-    color = "#00ff49";
+    color = "#00ff5f";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r113";
   ];
   "exit_src/sia-r113" -> "name_src/common" [
     style = "invis";
-    color = "#00ff49";
+    color = "#00ff5f";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r113";
   ];
   "exit_src/sia-r113" -> "name_src/common" [
     style = "invis";
-    color = "#00ff49";
+    color = "#00ff5f";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r113";
   ];
   "exit_src/sia-r113" -> "name_src/common" [
     style = "invis";
-    color = "#00ff49";
+    color = "#00ff5f";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r113";
   ];
   "exit_src/sia-r113" -> "name_src/common" [
     style = "invis";
-    color = "#00ff49";
+    color = "#00ff5f";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r113";
   ];
   "exit_src/common/expectation" -> "name_src/common/act" [
     style = "invis";
-    color = "#fbff00";
+    color = "#f9ff00";
     lhead = "cluster_src/common/act";
     ltail = "cluster_src/common/expectation";
   ];
   "exit_src/common/expectation" -> "name_src/common/act" [
     style = "invis";
-    color = "#fbff00";
+    color = "#f9ff00";
     lhead = "cluster_src/common/act";
     ltail = "cluster_src/common/expectation";
   ];
   "exit_src/sia-r53" -> "name_src/common" [
     style = "solid";
-    color = "#00ffb1";
+    color = "#00ffbe";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r53";
   ];
   "exit_src/sia-r53" -> "name_src/common" [
     style = "invis";
-    color = "#00ffb1";
+    color = "#00ffbe";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r53";
   ];
   "exit_src/sia-r53" -> "name_src/requirements" [
     style = "solid";
-    color = "#00ffb1";
+    color = "#00ffbe";
     lhead = "cluster_src/requirements";
     ltail = "cluster_src/sia-r53";
   ];
   "exit_src/sia-r53" -> "name_src/tags" [
     style = "solid";
-    color = "#00ffb1";
+    color = "#00ffbe";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r53";
   ];
@@ -5568,366 +5964,378 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
   ];
   "exit_src/sia-er87" -> "name_src/common" [
     style = "solid";
-    color = "#00ff7d";
+    color = "#00ff8e";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-er87";
   ];
   "exit_src/sia-er87" -> "name_src/common" [
     style = "invis";
-    color = "#00ff7d";
+    color = "#00ff8e";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-er87";
   ];
   "exit_src/sia-er87" -> "name_src/common" [
     style = "invis";
-    color = "#00ff7d";
+    color = "#00ff8e";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-er87";
   ];
   "exit_src/sia-er87" -> "name_src/common" [
     style = "invis";
-    color = "#00ff7d";
+    color = "#00ff8e";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-er87";
   ];
   "exit_src/sia-er87" -> "name_src/tags" [
     style = "solid";
-    color = "#00ff7d";
+    color = "#00ff8e";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-er87";
   ];
   "exit_src/sia-r35" -> "name_src/common" [
     style = "solid";
-    color = "#00ff8a";
+    color = "#00ff9a";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r35";
   ];
   "exit_src/sia-r35" -> "name_src/common" [
     style = "invis";
-    color = "#00ff8a";
+    color = "#00ff9a";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r35";
   ];
   "exit_src/sia-r35" -> "name_src/common" [
     style = "invis";
-    color = "#00ff8a";
+    color = "#00ff9a";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r35";
   ];
   "exit_src/sia-r35" -> "name_src/sia-r26" [
     style = "solid";
-    color = "#00ff8a";
+    color = "#00ff9a";
     lhead = "cluster_src/sia-r26";
     ltail = "cluster_src/sia-r35";
   ];
   "exit_src/sia-r35" -> "name_src/sia-r32" [
     style = "solid";
-    color = "#00ff8a";
+    color = "#00ff9a";
     lhead = "cluster_src/sia-r32";
     ltail = "cluster_src/sia-r35";
   ];
   "exit_src/sia-r35" -> "name_src/sia-r33" [
     style = "solid";
-    color = "#00ff8a";
+    color = "#00ff9a";
     lhead = "cluster_src/sia-r33";
     ltail = "cluster_src/sia-r35";
   ];
   "exit_src/sia-r35" -> "name_src/tags" [
     style = "solid";
-    color = "#00ff8a";
+    color = "#00ff9a";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r35";
   ];
   "exit_src/sia-r79" -> "name_src/common" [
     style = "solid";
-    color = "#00ff97";
+    color = "#00ffa6";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r79";
   ];
   "exit_src/sia-r79" -> "name_src/requirements" [
     style = "solid";
-    color = "#00ff97";
+    color = "#00ffa6";
     lhead = "cluster_src/requirements";
     ltail = "cluster_src/sia-r79";
   ];
   "exit_src/sia-r79" -> "name_src/tags" [
     style = "solid";
-    color = "#00ff97";
+    color = "#00ffa6";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r79";
   ];
   "exit_src/sia-r116" -> "name_src/common" [
     style = "solid";
-    color = "#00ffa4";
+    color = "#00ffb2";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r116";
   ];
   "exit_src/sia-r116" -> "name_src/tags" [
     style = "solid";
-    color = "#00ffa4";
+    color = "#00ffb2";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r116";
   ];
   "exit_src/sia-r98" -> "name_src/common" [
     style = "solid";
-    color = "#00ffcb";
+    color = "#00ffd5";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r98";
   ];
   "exit_src/sia-r98" -> "name_src/common" [
     style = "invis";
-    color = "#00ffcb";
+    color = "#00ffd5";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r98";
   ];
   "exit_src/sia-r98" -> "name_src/common" [
     style = "invis";
-    color = "#00ffcb";
+    color = "#00ffd5";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r98";
   ];
   "exit_src/sia-r98" -> "name_src/common" [
     style = "invis";
-    color = "#00ffcb";
+    color = "#00ffd5";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r98";
   ];
   "exit_src/sia-r98" -> "name_src/tags" [
     style = "solid";
-    color = "#00ffcb";
+    color = "#00ffd5";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r98";
   ];
   "exit_src/sia-r76" -> "name_src/common" [
     style = "solid";
-    color = "#00ffbe";
+    color = "#00ffca";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r76";
   ];
   "exit_src/sia-r76" -> "name_src/common" [
     style = "invis";
-    color = "#00ffbe";
+    color = "#00ffca";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r76";
   ];
   "exit_src/sia-r76" -> "name_src/tags" [
     style = "solid";
-    color = "#00ffbe";
+    color = "#00ffca";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r76";
   ];
   "exit_src/sia-r37" -> "name_src/common" [
     style = "solid";
-    color = "#adff00";
+    color = "#9aff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r37";
   ];
   "exit_src/sia-r37" -> "name_src/common" [
     style = "invis";
-    color = "#adff00";
+    color = "#9aff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r37";
   ];
   "exit_src/sia-r37" -> "name_src/common" [
     style = "invis";
-    color = "#adff00";
+    color = "#9aff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r37";
   ];
   "exit_src/sia-r37" -> "name_src/sia-r25" [
     style = "solid";
-    color = "#adff00";
+    color = "#9aff00";
     lhead = "cluster_src/sia-r25";
     ltail = "cluster_src/sia-r37";
   ];
   "exit_src/sia-r37" -> "name_src/sia-r31" [
     style = "solid";
-    color = "#adff00";
+    color = "#9aff00";
     lhead = "cluster_src/sia-r31";
     ltail = "cluster_src/sia-r37";
   ];
   "exit_src/sia-r37" -> "name_src/tags" [
     style = "solid";
-    color = "#adff00";
+    color = "#9aff00";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r37";
   ];
   "exit_src/sia-r95" -> "name_src/common" [
     style = "solid";
-    color = "#baff00";
+    color = "#a6ff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r95";
   ];
   "exit_src/sia-r95" -> "name_src/common" [
     style = "invis";
-    color = "#baff00";
+    color = "#a6ff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r95";
   ];
   "exit_src/sia-r95" -> "name_src/tags" [
     style = "solid";
-    color = "#baff00";
+    color = "#a6ff00";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r95";
   ];
   "src/common/diagnostic.ts" -> "name_src/common/diagnostic" [
     style = "solid";
-    color = "#2bff00";
+    color = "#18ff00";
     lhead = "cluster_src/common/diagnostic";
   ];
   "src/common/diagnostic.ts" -> "name_src/common/diagnostic" [
     style = "invis";
-    color = "#2bff00";
+    color = "#18ff00";
     lhead = "cluster_src/common/diagnostic";
   ];
   "src/common/diagnostic.ts" -> "name_src/common/diagnostic" [
     style = "invis";
-    color = "#2bff00";
+    color = "#18ff00";
     lhead = "cluster_src/common/diagnostic";
   ];
   "src/common/diagnostic.ts" -> "name_src/common/diagnostic" [
     style = "invis";
-    color = "#2bff00";
+    color = "#18ff00";
     lhead = "cluster_src/common/diagnostic";
   ];
   "src/common/diagnostic.ts" -> "name_src/common/diagnostic" [
     style = "invis";
-    color = "#2bff00";
+    color = "#18ff00";
     lhead = "cluster_src/common/diagnostic";
   ];
   "src/common/diagnostic.ts" -> "name_src/common/diagnostic" [
     style = "invis";
-    color = "#2bff00";
+    color = "#18ff00";
     lhead = "cluster_src/common/diagnostic";
   ];
   "src/common/diagnostic.ts" -> "name_src/common/diagnostic" [
     style = "invis";
-    color = "#2bff00";
+    color = "#18ff00";
     lhead = "cluster_src/common/diagnostic";
   ];
   "exit_src/sia-r114" -> "name_src/common" [
     style = "solid";
-    color = "#a0ff00";
+    color = "#8eff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r114";
   ];
   "exit_src/sia-r114" -> "name_src/tags" [
     style = "solid";
-    color = "#a0ff00";
+    color = "#8eff00";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r114";
   ];
   "exit_src/sia-r96" -> "name_src/common" [
     style = "solid";
-    color = "#ff2700";
+    color = "#ff2f00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r96";
   ];
   "exit_src/sia-r96" -> "name_src/common" [
     style = "invis";
-    color = "#ff2700";
+    color = "#ff2f00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r96";
   ];
   "exit_src/sia-r96" -> "name_src/common" [
     style = "invis";
-    color = "#ff2700";
+    color = "#ff2f00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r96";
   ];
   "exit_src/sia-r96" -> "name_src/tags" [
     style = "solid";
-    color = "#ff2700";
+    color = "#ff2f00";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r96";
   ];
   "exit_src/sia-r78" -> "name_src/common" [
     style = "solid";
-    color = "#ff3400";
+    color = "#ff3b00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r78";
   ];
   "exit_src/sia-r78" -> "name_src/common" [
     style = "invis";
-    color = "#ff3400";
+    color = "#ff3b00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r78";
   ];
   "exit_src/sia-r78" -> "name_src/requirements" [
     style = "solid";
-    color = "#ff3400";
+    color = "#ff3b00";
     lhead = "cluster_src/requirements";
     ltail = "cluster_src/sia-r78";
   ];
   "exit_src/sia-r78" -> "name_src/tags" [
     style = "solid";
-    color = "#ff3400";
+    color = "#ff3b00";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r78";
   ];
   "exit_src/sia-r117" -> "name_src/common" [
     style = "solid";
-    color = "#ff4100";
+    color = "#ff4700";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r117";
   ];
   "exit_src/sia-r117" -> "name_src/common" [
     style = "invis";
-    color = "#ff4100";
+    color = "#ff4700";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r117";
   ];
   "exit_src/sia-r117" -> "name_src/tags" [
     style = "solid";
-    color = "#ff4100";
+    color = "#ff4700";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r117";
   ];
   "exit_src/sia-r75" -> "name_src/common" [
     style = "solid";
-    color = "#ff5b00";
+    color = "#ff6b00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r75";
   ];
   "exit_src/sia-r75" -> "name_src/requirements" [
     style = "solid";
-    color = "#ff5b00";
+    color = "#ff6b00";
     lhead = "cluster_src/requirements";
     ltail = "cluster_src/sia-r75";
   ];
   "exit_src/sia-r75" -> "name_src/tags" [
     style = "solid";
-    color = "#ff5b00";
+    color = "#ff6b00";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r75";
   ];
   "exit_src/common/predicate" -> "name_src/common/dom" [
     style = "solid";
-    color = "#0030ff";
+    color = "#000cff";
     lhead = "cluster_src/common/dom";
     ltail = "cluster_src/common/predicate";
   ];
+  "exit_src/sia-r123" -> "name_src/common" [
+    style = "solid";
+    color = "#ff5300";
+    lhead = "cluster_src/common";
+    ltail = "cluster_src/sia-r123";
+  ];
+  "exit_src/sia-r123" -> "name_src/tags" [
+    style = "solid";
+    color = "#ff5300";
+    lhead = "cluster_src/tags";
+    ltail = "cluster_src/sia-r123";
+  ];
   "exit_src/sia-r39" -> "name_src/common" [
     style = "solid";
-    color = "#ff4e00";
+    color = "#ff5f00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r39";
   ];
   "exit_src/sia-r39" -> "name_src/common" [
     style = "invis";
-    color = "#ff4e00";
+    color = "#ff5f00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r39";
   ];
   "exit_src/sia-r39" -> "name_src/common" [
     style = "invis";
-    color = "#ff4e00";
+    color = "#ff5f00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r39";
   ];
   "exit_src/sia-r39" -> "name_src/tags" [
     style = "solid";
-    color = "#ff4e00";
+    color = "#ff5f00";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r39";
   ];
@@ -5943,186 +6351,204 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
   ];
   "exit_src/common/dom/get-colors" -> "src/common/dom/get-interposed-descendant.ts" [
     style = "solid";
-    color = "#fff600";
+    color = "#fff900";
     ltail = "cluster_src/common/dom/get-colors";
   ];
   "exit_src/sia-r72" -> "name_src/common" [
     style = "solid";
-    color = "#ff7500";
+    color = "#ff8200";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r72";
   ];
   "exit_src/sia-r72" -> "name_src/requirements" [
     style = "solid";
-    color = "#ff7500";
+    color = "#ff8200";
     lhead = "cluster_src/requirements";
     ltail = "cluster_src/sia-r72";
   ];
   "exit_src/sia-r72" -> "name_src/tags" [
     style = "solid";
-    color = "#ff7500";
+    color = "#ff8200";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r72";
   ];
   "exit_src/sia-r7" -> "name_src/common" [
     style = "solid";
-    color = "#ff6800";
+    color = "#ff7700";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r7";
   ];
   "exit_src/sia-r7" -> "name_src/tags" [
     style = "solid";
-    color = "#ff6800";
+    color = "#ff7700";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r7";
   ];
+  "exit_src/sia-r136" -> "name_src/common" [
+    style = "solid";
+    color = "#00ff24";
+    lhead = "cluster_src/common";
+    ltail = "cluster_src/sia-r136";
+  ];
+  "exit_src/sia-r136" -> "name_src/common" [
+    style = "invis";
+    color = "#00ff24";
+    lhead = "cluster_src/common";
+    ltail = "cluster_src/sia-r136";
+  ];
+  "exit_src/sia-r136" -> "name_src/tags" [
+    style = "solid";
+    color = "#00ff24";
+    lhead = "cluster_src/tags";
+    ltail = "cluster_src/sia-r136";
+  ];
   "exit_src/sia-r28" -> "name_src/common" [
     style = "solid";
-    color = "#00ff23";
+    color = "#00ff3b";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r28";
   ];
   "exit_src/sia-r28" -> "name_src/tags" [
     style = "solid";
-    color = "#00ff23";
+    color = "#00ff3b";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r28";
   ];
   "exit_src/sia-r42" -> "name_src/common" [
     style = "solid";
-    color = "#00ff16";
+    color = "#00ff2f";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r42";
   ];
   "exit_src/sia-r42" -> "name_src/common" [
     style = "invis";
-    color = "#00ff16";
+    color = "#00ff2f";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r42";
   ];
   "exit_src/sia-r42" -> "name_src/tags" [
     style = "solid";
-    color = "#00ff16";
+    color = "#00ff2f";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r42";
   ];
   "exit_src/sia-r64" -> "name_src/common" [
     style = "solid";
-    color = "#04ff00";
+    color = "#00ff0c";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r64";
   ];
   "exit_src/sia-r64" -> "name_src/tags" [
     style = "solid";
-    color = "#04ff00";
+    color = "#00ff0c";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r64";
   ];
   "exit_src/sia-r11" -> "name_src/common" [
     style = "solid";
-    color = "#00ff09";
+    color = "#00ff18";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r11";
   ];
   "exit_src/sia-r11" -> "name_src/tags" [
     style = "solid";
-    color = "#00ff09";
+    color = "#00ff18";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r11";
   ];
   "exit_src/sia-r12" -> "name_src/common" [
     style = "solid";
-    color = "#ffc200";
+    color = "#ffca00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r12";
   ];
   "exit_src/sia-r12" -> "name_src/tags" [
     style = "solid";
-    color = "#ffc200";
+    color = "#ffca00";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r12";
   ];
   "exit_src/sia-r67" -> "name_src/common" [
     style = "solid";
-    color = "#ffb600";
+    color = "#ffbe00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r67";
   ];
   "exit_src/sia-r67" -> "name_src/tags" [
     style = "solid";
-    color = "#ffb600";
+    color = "#ffbe00";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r67";
   ];
   "exit_src/sia-r41" -> "name_src/common" [
     style = "solid";
-    color = "#ffa900";
+    color = "#ffb200";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r41";
   ];
   "exit_src/sia-r41" -> "name_src/common" [
     style = "invis";
-    color = "#ffa900";
+    color = "#ffb200";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r41";
   ];
   "exit_src/sia-r41" -> "name_src/common" [
     style = "invis";
-    color = "#ffa900";
+    color = "#ffb200";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r41";
   ];
   "exit_src/sia-r41" -> "name_src/common" [
     style = "invis";
-    color = "#ffa900";
+    color = "#ffb200";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r41";
   ];
   "exit_src/sia-r41" -> "name_src/common" [
     style = "invis";
-    color = "#ffa900";
+    color = "#ffb200";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r41";
   ];
   "exit_src/sia-r41" -> "name_src/tags" [
     style = "solid";
-    color = "#ffa900";
+    color = "#ffb200";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r41";
   ];
   "exit_src/sia-r44" -> "name_src/common" [
     style = "solid";
-    color = "#ffcf00";
+    color = "#ffd500";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r44";
   ];
   "exit_src/sia-r44" -> "name_src/tags" [
     style = "solid";
-    color = "#ffcf00";
+    color = "#ffd500";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r44";
   ];
   "exit_src/sia-r62" -> "name_src/common" [
     style = "invis";
-    color = "#ffdc00";
+    color = "#ffe100";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r62";
   ];
   "exit_src/sia-r62" -> "name_src/common" [
     style = "invis";
-    color = "#ffdc00";
+    color = "#ffe100";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r62";
   ];
   "exit_src/sia-r62" -> "name_src/common" [
     style = "invis";
-    color = "#ffdc00";
+    color = "#ffe100";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r62";
   ];
   "exit_src/sia-r62" -> "name_src/common" [
     style = "invis";
-    color = "#ffdc00";
+    color = "#ffe100";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r62";
   ];
@@ -6135,70 +6561,76 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
   ];
   "exit_src/sia-r62" -> "name_src/tags" [
     style = "solid";
-    color = "#ffdc00";
+    color = "#ffe100";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r62";
   ];
+  "exit_src/sia-r130" -> "name_src/tags" [
+    style = "solid";
+    color = "#edff00";
+    lhead = "cluster_src/tags";
+    ltail = "cluster_src/sia-r130";
+  ];
   "exit_src/sia-r17" -> "name_src/common" [
     style = "solid";
-    color = "#ffe900";
+    color = "#ffed00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r17";
   ];
   "exit_src/sia-r17" -> "name_src/common" [
     style = "invis";
-    color = "#ffe900";
+    color = "#ffed00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r17";
   ];
   "exit_src/sia-r17" -> "name_src/tags" [
     style = "solid";
-    color = "#ffe900";
+    color = "#ffed00";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r17";
   ];
   "exit_src/common/dom" -> "name_src/common/applicability" [
     style = "solid";
-    color = "#93ff00";
+    color = "#82ff00";
     lhead = "cluster_src/common/applicability";
     ltail = "cluster_src/common/dom";
   ];
   "src/common/predicate.ts" -> "name_src/common/predicate" [
     style = "solid";
-    color = "#2bff00";
+    color = "#18ff00";
     lhead = "cluster_src/common/predicate";
   ];
   "src/common/predicate.ts" -> "name_src/common/predicate" [
     style = "invis";
-    color = "#2bff00";
+    color = "#18ff00";
     lhead = "cluster_src/common/predicate";
   ];
   "src/common/predicate.ts" -> "name_src/common/predicate" [
     style = "invis";
-    color = "#2bff00";
+    color = "#18ff00";
     lhead = "cluster_src/common/predicate";
   ];
   "exit_src/sia-r32" -> "name_src/common" [
     style = "solid";
-    color = "#e1ff00";
+    color = "#caff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r32";
   ];
   "exit_src/sia-r32" -> "name_src/common" [
     style = "invis";
-    color = "#e1ff00";
+    color = "#caff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r32";
   ];
   "exit_src/sia-r32" -> "name_src/common" [
     style = "invis";
-    color = "#e1ff00";
+    color = "#caff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r32";
   ];
   "exit_src/sia-r32" -> "name_src/tags" [
     style = "solid";
-    color = "#e1ff00";
+    color = "#caff00";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r32";
   ];
@@ -6207,22 +6639,22 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
   ];
   "exit_src/common/outcome" -> "src/common/diagnostic.ts" [
     style = "solid";
-    color = "#5200ff";
+    color = "#6b00ff";
     ltail = "cluster_src/common/outcome";
   ];
   "src/index.ts" -> "name_src/common" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/common";
   ];
   "src/index.ts" -> "name_src/common" [
     style = "invis";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/common";
   ];
   "src/index.ts" -> "name_src/common" [
     style = "invis";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/common";
   ];
   "src/index.ts" -> "src/deprecated.ts" [
@@ -6241,7 +6673,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
   ];
   "src/index.ts" -> "name_src/requirements" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/requirements";
   ];
   "src/index.ts" -> "src/rules.ts" [
@@ -6253,7 +6685,7 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
   ];
   "src/index.ts" -> "name_src/tags" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/tags";
   ];
   "src/index.ts" -> "src/version.ts" [
@@ -6265,165 +6697,189 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
   ];
   "exit_src/sia-r54" -> "name_src/common" [
     style = "solid";
-    color = "#c7ff00";
+    color = "#b2ff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r54";
   ];
   "exit_src/sia-r54" -> "name_src/tags" [
     style = "solid";
-    color = "#c7ff00";
+    color = "#b2ff00";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r54";
   ];
   "exit_src/sia-r111" -> "name_src/common" [
     style = "solid";
-    color = "#d4ff00";
+    color = "#beff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r111";
   ];
   "exit_src/sia-r111" -> "name_src/common" [
     style = "invis";
-    color = "#d4ff00";
+    color = "#beff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r111";
   ];
   "exit_src/sia-r111" -> "name_src/common" [
     style = "invis";
-    color = "#d4ff00";
+    color = "#beff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r111";
   ];
   "exit_src/sia-r111" -> "name_src/common" [
     style = "invis";
-    color = "#d4ff00";
+    color = "#beff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r111";
   ];
   "exit_src/sia-r111" -> "name_src/common" [
     style = "invis";
-    color = "#d4ff00";
+    color = "#beff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r111";
   ];
   "exit_src/sia-r111" -> "name_src/common" [
     style = "invis";
-    color = "#d4ff00";
+    color = "#beff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r111";
   ];
   "exit_src/sia-r111" -> "name_src/common" [
     style = "invis";
-    color = "#d4ff00";
+    color = "#beff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r111";
   ];
   "src/common/dom/get-colors.ts" -> "name_src/common/dom/get-colors" [
     style = "solid";
-    color = "#93ff00";
+    color = "#82ff00";
     lhead = "cluster_src/common/dom/get-colors";
   ];
   "src/common/dom/get-colors.ts" -> "name_src/common/dom/get-colors" [
     style = "invis";
-    color = "#93ff00";
+    color = "#82ff00";
     lhead = "cluster_src/common/dom/get-colors";
   ];
   "src/common/dom/get-colors.ts" -> "name_src/common/dom/get-colors" [
     style = "invis";
-    color = "#93ff00";
+    color = "#82ff00";
     lhead = "cluster_src/common/dom/get-colors";
   ];
   "src/common/dom/get-colors.ts" -> "name_src/common/dom/get-colors" [
     style = "invis";
-    color = "#93ff00";
+    color = "#82ff00";
     lhead = "cluster_src/common/dom/get-colors";
   ];
   "exit_src/sia-r90" -> "name_src/common" [
     style = "solid";
-    color = "#eeff00";
+    color = "#e1ff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r90";
   ];
   "exit_src/sia-r90" -> "name_src/common" [
     style = "invis";
-    color = "#eeff00";
+    color = "#e1ff00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r90";
   ];
   "exit_src/sia-r90" -> "name_src/tags" [
     style = "solid";
-    color = "#eeff00";
+    color = "#e1ff00";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r90";
   ];
+  "exit_src/sia-r128" -> "name_src/tags" [
+    style = "solid";
+    color = "#d5ff00";
+    lhead = "cluster_src/tags";
+    ltail = "cluster_src/sia-r128";
+  ];
   "exit_src/sia-r60" -> "name_src/common" [
     style = "solid";
-    color = "#ff0d00";
+    color = "#ff1800";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r60";
   ];
   "exit_src/sia-r60" -> "name_src/common" [
     style = "invis";
-    color = "#ff0d00";
+    color = "#ff1800";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r60";
   ];
   "exit_src/sia-r60" -> "name_src/requirements" [
     style = "solid";
-    color = "#ff0d00";
+    color = "#ff1800";
     lhead = "cluster_src/requirements";
     ltail = "cluster_src/sia-r60";
   ];
   "exit_src/sia-r60" -> "name_src/tags" [
     style = "solid";
-    color = "#ff0d00";
+    color = "#ff1800";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r60";
   ];
-  "exit_src/sia-r46" -> "name_src/common" [
+  "exit_src/sia-r132" -> "name_src/common" [
     style = "solid";
     color = "#ff0000";
+    lhead = "cluster_src/common";
+    ltail = "cluster_src/sia-r132";
+  ];
+  "exit_src/sia-r132" -> "name_src/common" [
+    style = "invis";
+    color = "#ff0000";
+    lhead = "cluster_src/common";
+    ltail = "cluster_src/sia-r132";
+  ];
+  "exit_src/sia-r132" -> "name_src/tags" [
+    style = "solid";
+    color = "#ff0000";
+    lhead = "cluster_src/tags";
+    ltail = "cluster_src/sia-r132";
+  ];
+  "exit_src/sia-r46" -> "name_src/common" [
+    style = "solid";
+    color = "#ff0c00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r46";
   ];
   "exit_src/sia-r46" -> "name_src/tags" [
     style = "solid";
-    color = "#ff0000";
+    color = "#ff0c00";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r46";
   ];
   "exit_src/sia-r15" -> "name_src/common" [
     style = "solid";
-    color = "#ff1a00";
+    color = "#ff2400";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r15";
   ];
   "exit_src/sia-r15" -> "name_src/common" [
     style = "invis";
-    color = "#ff1a00";
+    color = "#ff2400";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r15";
   ];
   "exit_src/sia-r15" -> "name_src/common" [
     style = "invis";
-    color = "#ff1a00";
+    color = "#ff2400";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r15";
   ];
   "exit_src/sia-r15" -> "name_src/common" [
     style = "invis";
-    color = "#ff1a00";
+    color = "#ff2400";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r15";
   ];
   "exit_src/sia-r15" -> "name_src/common" [
     style = "invis";
-    color = "#ff1a00";
+    color = "#ff2400";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r15";
   ];
   "exit_src/sia-r15" -> "name_src/tags" [
     style = "solid";
-    color = "#ff1a00";
+    color = "#ff2400";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r15";
   ];
@@ -6464,488 +6920,555 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
   ];
   "src/deprecated.ts" -> "name_src/sia-dr3" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-dr3";
   ];
   "src/deprecated.ts" -> "name_src/sia-dr34" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-dr34";
   ];
   "src/deprecated.ts" -> "name_src/sia-dr36" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-dr36";
   ];
   "src/deprecated.ts" -> "name_src/sia-dr6" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-dr6";
   ];
   "src/deprecated.ts" -> "name_src/sia-dr83" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-dr83";
   ];
   "exit_src/sia-r45" -> "name_src/common" [
     style = "solid";
-    color = "#a000ff";
+    color = "#be00ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r45";
   ];
   "exit_src/sia-r45" -> "name_src/tags" [
     style = "solid";
-    color = "#a000ff";
+    color = "#be00ff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r45";
   ];
   "exit_src/sia-r63" -> "name_src/common" [
     style = "solid";
-    color = "#ad00ff";
+    color = "#ca00ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r63";
   ];
   "exit_src/sia-r63" -> "name_src/tags" [
     style = "solid";
-    color = "#ad00ff";
+    color = "#ca00ff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r63";
   ];
+  "exit_src/sia-r131" -> "name_src/common" [
+    style = "solid";
+    color = "#b200ff";
+    lhead = "cluster_src/common";
+    ltail = "cluster_src/sia-r131";
+  ];
+  "exit_src/sia-r131" -> "name_src/tags" [
+    style = "solid";
+    color = "#b200ff";
+    lhead = "cluster_src/tags";
+    ltail = "cluster_src/sia-r131";
+  ];
   "exit_src/sia-r16" -> "name_src/common" [
     style = "solid";
-    color = "#9300ff";
+    color = "#a600ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r16";
   ];
   "exit_src/sia-r16" -> "name_src/tags" [
     style = "solid";
-    color = "#9300ff";
+    color = "#a600ff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r16";
   ];
   "exit_src/sia-r57" -> "name_src/common" [
     style = "solid";
-    color = "#e100ff";
+    color = "#f900ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r57";
   ];
   "exit_src/sia-r57" -> "name_src/requirements" [
     style = "solid";
-    color = "#e100ff";
+    color = "#f900ff";
     lhead = "cluster_src/requirements";
     ltail = "cluster_src/sia-r57";
   ];
   "exit_src/sia-r57" -> "name_src/tags" [
     style = "solid";
-    color = "#e100ff";
+    color = "#f900ff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r57";
   ];
   "exit_src/sia-r31" -> "name_src/common" [
     style = "dotted";
-    color = "#d400ff";
+    color = "#ed00ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r31";
   ];
   "exit_src/sia-r31" -> "name_src/common" [
     style = "invis";
-    color = "#d400ff";
+    color = "#ed00ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r31";
   ];
   "exit_src/sia-r31" -> "name_src/common" [
     style = "invis";
-    color = "#d400ff";
+    color = "#ed00ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r31";
   ];
   "exit_src/sia-r31" -> "name_src/tags" [
     style = "solid";
-    color = "#d400ff";
+    color = "#ed00ff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r31";
   ];
   "exit_src/sia-r93" -> "name_src/common" [
     style = "solid";
-    color = "#ba00ff";
+    color = "#d500ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r93";
   ];
   "exit_src/sia-r93" -> "name_src/common" [
     style = "invis";
-    color = "#ba00ff";
+    color = "#d500ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r93";
   ];
   "exit_src/sia-r93" -> "name_src/tags" [
     style = "solid";
-    color = "#ba00ff";
+    color = "#d500ff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r93";
   ];
   "exit_src/sia-r8" -> "name_src/common" [
     style = "solid";
-    color = "#c700ff";
+    color = "#e100ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r8";
   ];
   "exit_src/sia-r8" -> "name_src/common" [
     style = "invis";
-    color = "#c700ff";
+    color = "#e100ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r8";
   ];
   "exit_src/sia-r8" -> "name_src/tags" [
     style = "solid";
-    color = "#c700ff";
+    color = "#e100ff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r8";
   ];
   "exit_src/sia-r94" -> "name_src/common" [
     style = "solid";
-    color = "#fb00ff";
+    color = "#ff00ed";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r94";
   ];
   "exit_src/sia-r94" -> "name_src/tags" [
     style = "solid";
-    color = "#fb00ff";
+    color = "#ff00ed";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r94";
   ];
   "exit_src/sia-dr3" -> "name_src/common" [
     style = "solid";
-    color = "#ee00ff";
+    color = "#ff00f9";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-dr3";
   ];
   "exit_src/sia-dr3" -> "name_src/tags" [
     style = "solid";
-    color = "#ee00ff";
+    color = "#ff00f9";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-dr3";
   ];
   "exit_src/sia-r115" -> "name_src/common" [
     style = "solid";
-    color = "#ff00e9";
+    color = "#ff00d5";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r115";
   ];
   "exit_src/sia-r115" -> "name_src/tags" [
     style = "solid";
-    color = "#ff00e9";
+    color = "#ff00d5";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r115";
   ];
   "exit_src/sia-r50" -> "name_src/common" [
     style = "solid";
-    color = "#ff00dc";
+    color = "#ff00ca";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r50";
   ];
   "exit_src/sia-r50" -> "name_src/common" [
     style = "invis";
-    color = "#ff00dc";
+    color = "#ff00ca";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r50";
   ];
   "exit_src/sia-r50" -> "name_src/common" [
     style = "invis";
-    color = "#ff00dc";
+    color = "#ff00ca";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r50";
   ];
   "exit_src/sia-r50" -> "name_src/sia-r48" [
     style = "solid";
-    color = "#ff00dc";
+    color = "#ff00ca";
     lhead = "cluster_src/sia-r48";
     ltail = "cluster_src/sia-r50";
   ];
   "exit_src/sia-r50" -> "name_src/sia-r49" [
     style = "solid";
-    color = "#ff00dc";
+    color = "#ff00ca";
     lhead = "cluster_src/sia-r49";
     ltail = "cluster_src/sia-r50";
   ];
   "exit_src/sia-r50" -> "name_src/tags" [
     style = "solid";
-    color = "#ff00dc";
+    color = "#ff00ca";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r50";
   ];
   "exit_src/common/expectation" -> "name_src/common/act" [
     style = "invis";
-    color = "#fbff00";
+    color = "#f9ff00";
     lhead = "cluster_src/common/act";
     ltail = "cluster_src/common/expectation";
   ];
   "exit_src/common/expectation" -> "name_src/common/act" [
     style = "invis";
-    color = "#fbff00";
+    color = "#f9ff00";
     lhead = "cluster_src/common/act";
     ltail = "cluster_src/common/expectation";
   ];
   "exit_src/sia-r19" -> "name_src/common" [
     style = "solid";
-    color = "#ff8f00";
+    color = "#ff9a00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r19";
   ];
   "exit_src/sia-r19" -> "name_src/common" [
     style = "invis";
-    color = "#ff8f00";
+    color = "#ff9a00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r19";
   ];
   "exit_src/sia-r19" -> "name_src/requirements" [
     style = "solid";
-    color = "#ff8f00";
+    color = "#ff9a00";
     lhead = "cluster_src/requirements";
     ltail = "cluster_src/sia-r19";
   ];
   "exit_src/sia-r19" -> "name_src/tags" [
     style = "solid";
-    color = "#ff8f00";
+    color = "#ff9a00";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r19";
   ];
   "exit_src/sia-r86" -> "name_src/common" [
     style = "solid";
-    color = "#ff9c00";
+    color = "#ffa600";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r86";
   ];
   "exit_src/sia-r86" -> "name_src/requirements" [
     style = "solid";
-    color = "#ff9c00";
+    color = "#ffa600";
     lhead = "cluster_src/requirements";
     ltail = "cluster_src/sia-r86";
   ];
   "exit_src/sia-r86" -> "name_src/tags" [
     style = "solid";
-    color = "#ff9c00";
+    color = "#ffa600";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r86";
   ];
   "exit_src/sia-r20" -> "name_src/common" [
     style = "solid";
-    color = "#ff8200";
+    color = "#ff8e00";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r20";
   ];
   "exit_src/sia-r20" -> "name_src/requirements" [
     style = "solid";
-    color = "#ff8200";
+    color = "#ff8e00";
     lhead = "cluster_src/requirements";
     ltail = "cluster_src/sia-r20";
   ];
   "exit_src/sia-r20" -> "name_src/tags" [
     style = "solid";
-    color = "#ff8200";
+    color = "#ff8e00";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r20";
   ];
   "src/experimental.ts" -> "name_src/sia-er8" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-er8";
   ];
   "src/experimental.ts" -> "name_src/sia-er87" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-er87";
   ];
   "src/experimental.ts" -> "name_src/sia-r101" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r101";
   ];
   "src/experimental.ts" -> "name_src/sia-r109" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r109";
   ];
   "src/experimental.ts" -> "name_src/sia-r114" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r114";
   ];
   "src/experimental.ts" -> "name_src/sia-r115" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r115";
   ];
   "src/experimental.ts" -> "name_src/sia-r117" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r117";
   ];
   "src/experimental.ts" -> "name_src/sia-r118" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r118";
   ];
   "src/experimental.ts" -> "name_src/sia-r121" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r121";
   ];
   "src/experimental.ts" -> "name_src/sia-r122" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r122";
+  ];
+  "src/experimental.ts" -> "name_src/sia-r123" [
+    style = "solid";
+    color = "#5fff00";
+    lhead = "cluster_src/sia-r123";
+  ];
+  "src/experimental.ts" -> "name_src/sia-r125" [
+    style = "solid";
+    color = "#5fff00";
+    lhead = "cluster_src/sia-r125";
+  ];
+  "src/experimental.ts" -> "name_src/sia-r126" [
+    style = "solid";
+    color = "#5fff00";
+    lhead = "cluster_src/sia-r126";
+  ];
+  "src/experimental.ts" -> "name_src/sia-r128" [
+    style = "solid";
+    color = "#5fff00";
+    lhead = "cluster_src/sia-r128";
+  ];
+  "src/experimental.ts" -> "name_src/sia-r129" [
+    style = "solid";
+    color = "#5fff00";
+    lhead = "cluster_src/sia-r129";
+  ];
+  "src/experimental.ts" -> "name_src/sia-r130" [
+    style = "solid";
+    color = "#5fff00";
+    lhead = "cluster_src/sia-r130";
+  ];
+  "src/experimental.ts" -> "name_src/sia-r131" [
+    style = "solid";
+    color = "#5fff00";
+    lhead = "cluster_src/sia-r131";
+  ];
+  "src/experimental.ts" -> "name_src/sia-r132" [
+    style = "solid";
+    color = "#5fff00";
+    lhead = "cluster_src/sia-r132";
+  ];
+  "src/experimental.ts" -> "name_src/sia-r133" [
+    style = "solid";
+    color = "#5fff00";
+    lhead = "cluster_src/sia-r133";
+  ];
+  "src/experimental.ts" -> "name_src/sia-r134" [
+    style = "solid";
+    color = "#5fff00";
+    lhead = "cluster_src/sia-r134";
+  ];
+  "src/experimental.ts" -> "name_src/sia-r136" [
+    style = "solid";
+    color = "#5fff00";
+    lhead = "cluster_src/sia-r136";
   ];
   "src/experimental.ts" -> "name_src/sia-r82" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r82";
   ];
   "src/experimental.ts" -> "name_src/sia-r98" [
     style = "solid";
-    color = "#79ff00";
+    color = "#5fff00";
     lhead = "cluster_src/sia-r98";
   ];
   "exit_src/sia-r85" -> "name_src/common" [
     style = "solid";
-    color = "#ff0068";
+    color = "#ff005f";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r85";
   ];
   "exit_src/sia-r85" -> "name_src/requirements" [
     style = "solid";
-    color = "#ff0068";
+    color = "#ff005f";
     lhead = "cluster_src/requirements";
     ltail = "cluster_src/sia-r85";
   ];
   "exit_src/sia-r85" -> "name_src/tags" [
     style = "solid";
-    color = "#ff0068";
+    color = "#ff005f";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r85";
   ];
   "exit_src/sia-r49" -> "name_src/common" [
     style = "solid";
-    color = "#ff008f";
+    color = "#ff0082";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r49";
   ];
   "exit_src/sia-r49" -> "name_src/common" [
     style = "invis";
-    color = "#ff008f";
+    color = "#ff0082";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r49";
   ];
   "exit_src/sia-r49" -> "name_src/tags" [
     style = "solid";
-    color = "#ff008f";
+    color = "#ff0082";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r49";
   ];
   "exit_src/common/applicability" -> "name_src/common/dom" [
     style = "solid";
-    color = "#ff009c";
+    color = "#ff008e";
     lhead = "cluster_src/common/dom";
     ltail = "cluster_src/common/applicability";
   ];
   "exit_src/common/applicability" -> "name_src/common/act" [
     style = "invis";
-    color = "#ff009c";
+    color = "#ff008e";
     lhead = "cluster_src/common/act";
     ltail = "cluster_src/common/applicability";
   ];
   "exit_src/sia-dr34" -> "name_src/common" [
     style = "dotted";
-    color = "#ff0075";
+    color = "#ff006b";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-dr34";
   ];
   "exit_src/sia-dr34" -> "name_src/common" [
     style = "invis";
-    color = "#ff0075";
+    color = "#ff006b";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-dr34";
   ];
   "exit_src/sia-dr34" -> "name_src/common" [
     style = "invis";
-    color = "#ff0075";
+    color = "#ff006b";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-dr34";
   ];
   "exit_src/sia-dr34" -> "name_src/tags" [
     style = "solid";
-    color = "#ff0075";
+    color = "#ff006b";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-dr34";
   ];
   "exit_src/sia-r23" -> "name_src/common" [
     style = "dotted";
-    color = "#ff0082";
+    color = "#ff0077";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r23";
   ];
   "exit_src/sia-r23" -> "name_src/common" [
     style = "invis";
-    color = "#ff0082";
+    color = "#ff0077";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r23";
   ];
   "exit_src/sia-r23" -> "name_src/common" [
     style = "invis";
-    color = "#ff0082";
+    color = "#ff0077";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r23";
   ];
   "exit_src/sia-r23" -> "name_src/tags" [
     style = "solid";
-    color = "#ff0082";
+    color = "#ff0077";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r23";
   ];
   "exit_src/sia-r80" -> "name_src/common" [
     style = "solid";
-    color = "#ff005b";
+    color = "#ff0053";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r80";
   ];
   "exit_src/sia-r80" -> "name_src/tags" [
     style = "solid";
-    color = "#ff005b";
+    color = "#ff0053";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r80";
   ];
   "exit_src/sia-r26" -> "name_src/common" [
     style = "dotted";
-    color = "#ff004e";
+    color = "#ff0047";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r26";
   ];
   "exit_src/sia-r26" -> "name_src/common" [
     style = "invis";
-    color = "#ff004e";
+    color = "#ff0047";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r26";
   ];
   "exit_src/sia-r26" -> "name_src/common" [
     style = "invis";
-    color = "#ff004e";
+    color = "#ff0047";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r26";
   ];
   "exit_src/sia-r26" -> "name_src/tags" [
     style = "solid";
-    color = "#ff004e";
+    color = "#ff0047";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r26";
   ];
   "exit_src/sia-dr83" -> "name_src/common" [
     style = "solid";
-    color = "#ff0027";
+    color = "#ff0024";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-dr83";
   ];
   "exit_src/sia-dr83" -> "name_src/tags" [
     style = "solid";
-    color = "#ff0027";
+    color = "#ff0024";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-dr83";
   ];
@@ -6954,84 +7477,84 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
   ];
   "exit_src/common/act" -> "src/common/diagnostic.ts" [
     style = "solid";
-    color = "#8600ff";
+    color = "#9a00ff";
     ltail = "cluster_src/common/act";
   ];
   "exit_src/common/act" -> "name_src/common/dom" [
     style = "solid";
-    color = "#8600ff";
+    color = "#9a00ff";
     lhead = "cluster_src/common/dom";
     ltail = "cluster_src/common/act";
   ];
   "exit_src/common" -> "name_src/sia-dr83" [
     style = "solid";
-    color = "#2bff00";
+    color = "#18ff00";
     lhead = "cluster_src/sia-dr83";
     ltail = "cluster_src/common";
   ];
   "exit_src/common" -> "name_src/sia-r109" [
     style = "solid";
-    color = "#2bff00";
+    color = "#18ff00";
     lhead = "cluster_src/sia-r109";
     ltail = "cluster_src/common";
   ];
   "exit_src/common" -> "name_src/sia-r14" [
     style = "solid";
-    color = "#2bff00";
+    color = "#18ff00";
     lhead = "cluster_src/sia-r14";
     ltail = "cluster_src/common";
   ];
   "exit_src/common" -> "name_src/sia-r16" [
     style = "solid";
-    color = "#2bff00";
+    color = "#18ff00";
     lhead = "cluster_src/sia-r16";
     ltail = "cluster_src/common";
   ];
   "exit_src/common" -> "name_src/sia-r55" [
     style = "solid";
-    color = "#2bff00";
+    color = "#18ff00";
     lhead = "cluster_src/sia-r55";
     ltail = "cluster_src/common";
   ];
   "exit_src/common" -> "name_src/sia-r56" [
     style = "solid";
-    color = "#2bff00";
+    color = "#18ff00";
     lhead = "cluster_src/sia-r56";
     ltail = "cluster_src/common";
   ];
   "exit_src/common" -> "name_src/sia-r61" [
     style = "solid";
-    color = "#2bff00";
+    color = "#18ff00";
     lhead = "cluster_src/sia-r61";
     ltail = "cluster_src/common";
   ];
   "exit_src/common" -> "name_src/sia-r62" [
     style = "solid";
-    color = "#2bff00";
+    color = "#18ff00";
     lhead = "cluster_src/sia-r62";
     ltail = "cluster_src/common";
   ];
   "exit_src/common" -> "name_src/sia-r65" [
     style = "solid";
-    color = "#2bff00";
+    color = "#18ff00";
     lhead = "cluster_src/sia-r65";
     ltail = "cluster_src/common";
   ];
   "exit_src/common" -> "name_src/sia-r75" [
     style = "solid";
-    color = "#2bff00";
+    color = "#18ff00";
     lhead = "cluster_src/sia-r75";
     ltail = "cluster_src/common";
   ];
   "exit_src/sia-r65" -> "name_src/common" [
     style = "solid";
-    color = "#ff001a";
+    color = "#ff0018";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r65";
   ];
   "exit_src/sia-r65" -> "name_src/common" [
     style = "invis";
-    color = "#ff001a";
+    color = "#ff0018";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r65";
   ];
@@ -7044,157 +7567,157 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
   ];
   "exit_src/sia-r65" -> "name_src/tags" [
     style = "solid";
-    color = "#ff001a";
+    color = "#ff0018";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r65";
   ];
   "exit_src/sia-r10" -> "name_src/common" [
     style = "solid";
-    color = "#ff000d";
+    color = "#ff000c";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r10";
   ];
   "exit_src/sia-r10" -> "name_src/tags" [
     style = "solid";
-    color = "#ff000d";
+    color = "#ff000c";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r10";
   ];
   "exit_src/sia-r29" -> "name_src/common" [
     style = "dotted";
-    color = "#ff0034";
+    color = "#ff002f";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r29";
   ];
   "exit_src/sia-r29" -> "name_src/common" [
     style = "invis";
-    color = "#ff0034";
+    color = "#ff002f";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r29";
   ];
   "exit_src/sia-r29" -> "name_src/common" [
     style = "invis";
-    color = "#ff0034";
+    color = "#ff002f";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r29";
   ];
   "exit_src/sia-r29" -> "name_src/tags" [
     style = "solid";
-    color = "#ff0034";
+    color = "#ff002f";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r29";
   ];
   "exit_src/sia-r43" -> "name_src/common" [
     style = "solid";
-    color = "#ff0041";
+    color = "#ff003b";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r43";
   ];
   "exit_src/sia-r43" -> "name_src/tags" [
     style = "solid";
-    color = "#ff0041";
+    color = "#ff003b";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r43";
   ];
   "exit_src/sia-r68" -> "name_src/common" [
     style = "solid";
-    color = "#7900ff";
+    color = "#8e00ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r68";
   ];
   "exit_src/sia-r68" -> "name_src/common" [
     style = "invis";
-    color = "#7900ff";
+    color = "#8e00ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r68";
   ];
   "exit_src/sia-r68" -> "name_src/tags" [
     style = "solid";
-    color = "#7900ff";
+    color = "#8e00ff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r68";
   ];
   "exit_src/common/outcome" -> "name_src/common/diagnostic" [
     style = "solid";
-    color = "#5200ff";
+    color = "#6b00ff";
     lhead = "cluster_src/common/diagnostic";
     ltail = "cluster_src/common/outcome";
   ];
   "exit_src/sia-r82" -> "name_src/common" [
     style = "solid";
-    color = "#5f00ff";
+    color = "#7700ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r82";
   ];
   "exit_src/sia-r82" -> "name_src/common" [
     style = "invis";
-    color = "#5f00ff";
+    color = "#7700ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r82";
   ];
   "exit_src/sia-r82" -> "name_src/tags" [
     style = "solid";
-    color = "#5f00ff";
+    color = "#7700ff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r82";
   ];
   "exit_src/sia-r24" -> "name_src/common" [
     style = "dotted";
-    color = "#6c00ff";
+    color = "#8200ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r24";
   ];
   "exit_src/sia-r24" -> "name_src/common" [
     style = "invis";
-    color = "#6c00ff";
+    color = "#8200ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r24";
   ];
   "exit_src/sia-r24" -> "name_src/common" [
     style = "invis";
-    color = "#6c00ff";
+    color = "#8200ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r24";
   ];
   "exit_src/sia-r24" -> "name_src/tags" [
     style = "solid";
-    color = "#6c00ff";
+    color = "#8200ff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r24";
   ];
   "exit_src/sia-r27" -> "name_src/common" [
     style = "solid";
-    color = "#00ffff";
+    color = "#00edff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r27";
   ];
   "exit_src/sia-r27" -> "name_src/common" [
     style = "invis";
-    color = "#00ffff";
+    color = "#00edff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r27";
   ];
   "exit_src/sia-r27" -> "name_src/common" [
     style = "invis";
-    color = "#00ffff";
+    color = "#00edff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r27";
   ];
   "exit_src/sia-r27" -> "name_src/sia-r22" [
     style = "solid";
-    color = "#00ffff";
+    color = "#00edff";
     lhead = "cluster_src/sia-r22";
     ltail = "cluster_src/sia-r27";
   ];
   "exit_src/sia-r27" -> "name_src/sia-r31" [
     style = "solid";
-    color = "#00ffff";
+    color = "#00edff";
     lhead = "cluster_src/sia-r31";
     ltail = "cluster_src/sia-r27";
   ];
   "exit_src/sia-r27" -> "name_src/tags" [
     style = "solid";
-    color = "#00ffff";
+    color = "#00edff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r27";
   ];
@@ -7214,37 +7737,37 @@ digraph "dependency-graph-@siteimprove/alfa-rules" {
   ];
   "exit_src/sia-r81" -> "name_src/common" [
     style = "solid";
-    color = "#00fff2";
+    color = "#00f9ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r81";
   ];
   "exit_src/sia-r81" -> "name_src/common" [
     style = "invis";
-    color = "#00fff2";
+    color = "#00f9ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r81";
   ];
   "exit_src/sia-r81" -> "name_src/common" [
     style = "invis";
-    color = "#00fff2";
+    color = "#00f9ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r81";
   ];
   "exit_src/sia-r81" -> "name_src/common" [
     style = "invis";
-    color = "#00fff2";
+    color = "#00f9ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r81";
   ];
   "exit_src/sia-r81" -> "name_src/common" [
     style = "invis";
-    color = "#00fff2";
+    color = "#00f9ff";
     lhead = "cluster_src/common";
     ltail = "cluster_src/sia-r81";
   ];
   "exit_src/sia-r81" -> "name_src/tags" [
     style = "solid";
-    color = "#00fff2";
+    color = "#00f9ff";
     lhead = "cluster_src/tags";
     ltail = "cluster_src/sia-r81";
   ];
