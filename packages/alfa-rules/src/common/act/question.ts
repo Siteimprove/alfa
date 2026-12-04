@@ -302,5 +302,16 @@ export namespace Question {
       message:
         "Is the same information also available as regular text in the same page?",
     },
+    // R123 (experimental)
+    "does-video-require-pause-stop-hide": {
+      type: "boolean",
+      message:
+        "Does this video start moving on its own and keep moving for more than five seconds alongside other content? Count time spent looping. Answer no if the motion is essential to the activity.",
+    },
+    "video-pause-control": {
+      type: "node",
+      message:
+        "Which control pauses, stops, or hides this video? Test it with the keyboard. If you pause the video, check that it stays paused while you use the page. Choose none only if no method works.",
+    },
   } as const;
 }

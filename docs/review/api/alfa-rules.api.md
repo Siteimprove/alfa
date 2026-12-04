@@ -77,20 +77,23 @@ const _default_11: Rule.Atomic<Page, Element_2<string>, {}, Element_2<string>>;
 // @public
 const _default_12: Rule.Atomic<Page, Element_2<string>, {}, Element_2<string>>;
 
-// @public @deprecated (undocumented)
-const _default_13: Rule.Atomic<Page, Element_2<string>, {}, Element_2<string>>;
+// @public
+const _default_13: Rule.Atomic<Page, Element_2<string>, Question.Metadata, Element_2<string>>;
 
 // @public @deprecated (undocumented)
 const _default_14: Rule.Atomic<Page, Element_2<string>, {}, Element_2<string>>;
 
 // @public @deprecated (undocumented)
-const _default_15: Rule.Atomic<Page, Element_2<string>, Question.Metadata, Element_2<string>>;
+const _default_15: Rule.Atomic<Page, Element_2<string>, {}, Element_2<string>>;
 
 // @public @deprecated (undocumented)
 const _default_16: Rule.Atomic<Page, Element_2<string>, Question.Metadata, Element_2<string>>;
 
 // @public @deprecated (undocumented)
-const _default_17: Rule.Atomic<Page, Text_2, {}, Text_2>;
+const _default_17: Rule.Atomic<Page, Element_2<string>, Question.Metadata, Element_2<string>>;
+
+// @public @deprecated (undocumented)
+const _default_18: Rule.Atomic<Page, Text_2, {}, Text_2>;
 
 // @public
 const _default_2: Rule.Atomic<Page, Document_2, Question.Metadata, Element_2<string>>;
@@ -118,11 +121,11 @@ const _default_9: Rule.Atomic<Page, Element_2<string>, Question.Metadata, Elemen
 
 declare namespace deprecatedRules {
     export {
-        _default_13 as DR3,
-        _default_14 as DR6,
-        _default_15 as DR34,
-        _default_16 as DR36,
-        _default_17 as DR83
+        _default_14 as DR3,
+        _default_15 as DR6,
+        _default_16 as DR34,
+        _default_17 as DR36,
+        _default_18 as DR83
     }
 }
 export { deprecatedRules }
@@ -164,7 +167,8 @@ declare namespace experimentalRules {
         _default_9 as R117,
         _default_10 as R118,
         _default_11 as R121,
-        _default_12 as R122
+        _default_12 as R122,
+        _default_13 as R123
     }
 }
 export { experimentalRules }
@@ -443,6 +447,14 @@ export namespace Question {
         readonly "is-image-text-redundant": {
             readonly type: "boolean";
             readonly message: "Is the same information also available as regular text in the same page?";
+        };
+        readonly "does-video-require-pause-stop-hide": {
+            readonly type: "boolean";
+            readonly message: "Does this video start moving on its own and keep moving for more than five seconds alongside other content? Count time spent looping. Answer no if the motion is essential to the activity.";
+        };
+        readonly "video-pause-control": {
+            readonly type: "node";
+            readonly message: "Which control pauses, stops, or hides this video? Test it with the keyboard. If you pause the video, check that it stays paused while you use the page. Choose none only if no method works.";
         };
     };
         {};
